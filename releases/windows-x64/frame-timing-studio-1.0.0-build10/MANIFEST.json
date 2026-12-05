@@ -1,0 +1,241 @@
+{
+  "_comment": "Windows x64, Frame Timing Studio 1.0.0 build 10 (internal candidate). Archives are files of the GitHub release windows-x64-1.0.0-build10; see SHA256SUMS.",
+  "release": {
+    "application": "Frame Timing Studio",
+    "version": "1.0.0",
+    "build": 10,
+    "platform": "windows-x64",
+    "profile": "commercial",
+    "folder": "releases/windows-x64/frame-timing-studio-1.0.0-build10",
+    "ci_run": "47230010095",
+    "ci_job": "144694767920",
+    "source_commit": "cb895ddc8ca2d2cfe24de670e835ea81fa917581",
+    "source_worktree_dirty": true,
+    "portable_zip": "FrameTimingStudio-1.0.0-build10-windows-x64.zip",
+    "portable_zip_sha256": "9c589f44510be57aed3450a5057387aa72ae35b345d029584b6817cf9c84d145",
+    "code_signed": false,
+    "extended_encoders_included": false,
+    "status": "internal candidate; not the final public Windows release; extended encoders not included and not covered"
+  },
+  "toolchain": {
+    "windows": "Windows Server 2025 (10.0.26100), GitHub-hosted runner",
+    "msvc": "14.52.37025 (Visual Studio 18, VSCMD 18.12.1)",
+    "windows_sdk": "10.0.26100.0",
+    "python": "3.12.10 (python.org build)",
+    "rust": "1.99.1 (58cf8f9c35b355199727627d07ae34a4e2846d67)",
+    "cmake": "4.5.0",
+    "ninja": "1.13.2",
+    "msys2": "make, nasm, pkgconf, diffutils from MSYS2 (package versions not recorded by the build)",
+    "cython": "3.1.0",
+    "setuptools": "84.0.0",
+    "pyinstaller": "6.22.2",
+    "uv": "0.11.32 (workflow pin)"
+  },
+  "sources": [
+    {
+      "component": "FFmpeg",
+      "version": "9.0.2",
+      "license": "LGPL-2.1-or-later",
+      "archive": "ffmpeg-9.0.2.tar.xz",
+      "url": "https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz",
+      "sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e",
+      "modified": false,
+      "origin": "file of the release windows-x64-1.0.0-build10",
+      "status": "confirmed (manifest.json and manifest.windows-x64.json pin the same SHA-256)",
+      "used_by": [
+        "ffmpeg.exe / ffprobe.exe (static, /MT)",
+        "avcodec-63, avdevice-63, avfilter-12, avformat-63, avutil-61, swresample-7, swscale-10 DLLs"
+      ],
+      "build_script_path": "third_party/ffmpeg/.cache/windows/ffmpeg-9.0.2.tar.xz"
+    },
+    {
+      "component": "Intel libvpl dispatcher",
+      "version": "v2.15.0",
+      "license": "MIT",
+      "archive": "libvpl-2.15.0.tar.gz",
+      "url": "https://github.com/intel/libvpl/archive/refs/tags/v2.15.0.tar.gz",
+      "sha256": "7218c3b8206b123204c3827ce0cf7c008d5c693c1f58ab461958d05fe6f847b3",
+      "modified": false,
+      "install_tweak": "installed vpl.pc gets 'Libs.private: -ladvapi32 -lole32'",
+      "origin": "file of the release windows-x64-1.0.0-build10",
+      "status": "confirmed (windows-deps.json)",
+      "build_script_path": "third_party/ffmpeg/.cache/windows/libvpl.tar.gz"
+    },
+    {
+      "component": "NVIDIA nv-codec-headers",
+      "version": "n12.1.14.0",
+      "license": "MIT",
+      "archive": "nv-codec-headers-n12.1.14.0.tar.gz",
+      "url": "https://github.com/FFmpeg/nv-codec-headers/archive/refs/tags/n12.1.14.0.tar.gz",
+      "sha256": "2fefaa227d2a3b4170797796425a59d1dd2ed5fd231db9b4244468ba327acd0b",
+      "modified": false,
+      "origin": "file of the release windows-x64-1.0.0-build10",
+      "status": "confirmed (windows-deps.json)",
+      "build_script_path": "third_party/ffmpeg/.cache/windows/nv-codec-headers.tar.gz"
+    },
+    {
+      "component": "AMD AMF headers",
+      "version": "v1.5.3",
+      "license": "MIT",
+      "archive": "AMF-headers-v1.5.3.tar.gz",
+      "url": "https://github.com/GPUOpen-LibrariesAndSDKs/AMF/releases/download/v1.5.3/AMF-headers-v1.5.3.tar.gz",
+      "sha256": "0f521ad98041f8001147cded4a660127f18b1c27a801a5cd691bda1fa48381be",
+      "modified": false,
+      "origin": "file of the release windows-x64-1.0.0-build10",
+      "status": "confirmed (windows-deps.json)",
+      "build_script_path": "third_party/ffmpeg/.cache/windows/amf-headers.tar.gz"
+    },
+    {
+      "component": "zlib",
+      "version": "1.3.1",
+      "license": "Zlib",
+      "archive": "zlib-1.3.1.tar.gz",
+      "url": "https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz",
+      "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23",
+      "modified": false,
+      "install_tweak": "installed zconf.h: '#ifdef HAVE_UNISTD_H' replaced by '#if 0' (MSVC has no unistd.h); zlibstatic.lib installed as zlib.lib",
+      "origin": "file of the release windows-x64-1.0.0-build10",
+      "status": "confirmed (windows-deps.json)",
+      "used_by": [
+        "FFmpeg DLLs for PyAV"
+      ],
+      "build_script_path": "third_party/ffmpeg/.cache/windows/zlib.tar.gz"
+    },
+    {
+      "component": "PyAV",
+      "version": "18.1.0",
+      "license": "BSD-3-Clause",
+      "archive": "av-18.1.0.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/8d/f4/f22114d30d3435e38c6af2b4870f37b864403dca6ae7af747a289ce0a18e/av-18.1.0.tar.gz",
+      "sha256": "47bfc286e1bc9de7ab4681fc2b575cd2460a66919d31ffe1bd5aa54fae531a28",
+      "modified": false,
+      "origin": "file of the release windows-x64-1.0.0-build10",
+      "status": "confirmed (third_party/pyav/manifest.json and uv.lock)",
+      "note": "The PyPI binary wheel av-18.1.0-cp311-abi3-win_amd64.whl is removed by the build and never shipped.",
+      "build_script_path": "third_party/pyav/.cache/av-18.1.0.tar.gz"
+    },
+    {
+      "component": "Qt Base",
+      "version": "6.11.0",
+      "license": "LGPLv3 (selected)",
+      "archive": "qtbase-everywhere-src-6.11.0.tar.xz",
+      "url": "https://download.qt.io/archive/qt/6.11/6.11.0/submodules/qtbase-everywhere-src-6.11.0.tar.xz",
+      "sha256": "231ad85979864d914dc9568a1b71c91d6cf20d7b2021d059103bf0eb51cb755e",
+      "origin": "file of the release windows-x64-1.0.0-build10",
+      "status": "confirmed: all shipped Qt, PySide6 and Shiboken binaries equal the official 6.11.0 wheels byte for byte (2026-12-05); this archive is the published source of that release"
+    },
+    {
+      "component": "Qt Image Formats",
+      "version": "6.11.0",
+      "license": "LGPLv3 (selected); bundled libtiff under its own terms",
+      "archive": "qtimageformats-everywhere-src-6.11.0.tar.xz",
+      "url": "https://download.qt.io/archive/qt/6.11/6.11.0/submodules/qtimageformats-everywhere-src-6.11.0.tar.xz",
+      "sha256": "d3adb02ac5e2fe24068dbdaee0d7cc68cc3fa8553291c1bfce77c9fe8e940cc8",
+      "origin": "file of the release windows-x64-1.0.0-build10",
+      "status": "confirmed: all shipped Qt, PySide6 and Shiboken binaries equal the official 6.11.0 wheels byte for byte (2026-12-05); this archive is the published source of that release"
+    },
+    {
+      "component": "Qt for Python (PySide6, Shiboken6)",
+      "version": "6.11.0",
+      "license": "LGPLv3 (selected)",
+      "archive": "pyside-setup-everywhere-src-6.11.0.tar.xz",
+      "url": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.0-src/pyside-setup-everywhere-src-6.11.0.tar.xz",
+      "sha256": "48d5c44d7c3ed861055d5491486e6a220ef5006573cae01a5fae3fb69d786336",
+      "origin": "file of the release windows-x64-1.0.0-build10",
+      "status": "confirmed: all shipped Qt, PySide6 and Shiboken binaries equal the official 6.11.0 wheels byte for byte (2026-12-05); this archive is the published source of that release"
+    },
+    {
+      "component": "Mesa (inside opengl32sw.dll of the PySide6 wheel)",
+      "version": "11.2.2 (string in the binary); LLVM 3.6.2",
+      "license": "MIT and others (Mesa), NCSA (LLVM)",
+      "archive": "mesa-11.2.2.tar.xz",
+      "url": "https://archive.mesa3d.org/older-versions/11.x/11.2.2/mesa-11.2.2.tar.xz",
+      "sha256": "40e148812388ec7c6d7b6657d5a16e2e8dabba8b97ddfceea5197947647bdfb4",
+      "status": "reference copy; the build configuration of the DLL is not recorded"
+    }
+  ],
+  "shipped_wheels": [
+    {
+      "name": "pyside6_essentials-6.11.0-cp310-abi3-win_amd64.whl",
+      "sha256": "3b3362882ad9389357a80504e600180006a957731fec05786fced7b038461fdf",
+      "note": "official PyPI wheel, unmodified; the build keeps Qt6Core/Gui/Widgets and the plugins named in README.md"
+    },
+    {
+      "name": "shiboken6-6.11.0-cp310-abi3-win_amd64.whl",
+      "sha256": "483ff78a73c7b3189ca924abc694318084f078bcfeaffa68e32024ff2d025ee1",
+      "note": "official PyPI wheel, unmodified"
+    },
+    {
+      "name": "numpy-2.5.3-cp312-cp312-win_amd64.whl",
+      "sha256": "0a59a421a32580a009e8a1751345bf829631b990dc1794b80514ab722b435def",
+      "note": "BSD-3-Clause; carries OpenBLAS and private Visual C++ runtime copies"
+    },
+    {
+      "name": "pyyaml-6.0.3-cp312-cp312-win_amd64.whl",
+      "sha256": "5fcd34e47f6e0b794d17de1b4ff496c00986e1c83f7ab2fb8fcfe9616ff7477b",
+      "note": "MIT"
+    },
+    {
+      "name": "pyinstaller-6.22.2-py3-none-win_amd64.whl",
+      "sha256": "9b990fa6bbe143572f06644a984ad0d7aa2e2ccc6929d4916031343a5888e9a7",
+      "note": "bootloader: GPL-2.0-or-later with the PyInstaller Bootloader Exception; source in pyinstaller-6.22.2.tar.gz (sha256 89b65a3ad07d9dd5832253e37bc45f31872d10d7f9d5c9fd0fdd6088a83829dd), optional"
+    }
+  ],
+  "no_source_obligation": [
+    "Python 3.12.10 runtime (PSF License) and the libraries of its Windows build (OpenSSL 3, libffi, libexpat, zlib, bzip2, XZ Utils, as bundled)",
+    "Rust 1.99.1 standard library and the Cargo crates of the native module (MIT/Apache-2.0 and similar); windows-sys 0.61.2 and windows-link 0.2.1 are Windows-only",
+    "Microsoft Visual C++ runtime DLLs (redistributable files, toolchain redist 14.52.37025)"
+  ],
+  "not_in_this_release": [
+    "Sparkle (macOS only)",
+    "standalone Python 3.12.14 (macOS only)",
+    "x264, x265, SVT-AV1 and the GPL FFmpeg programs (Build 10: --extended 0)"
+  ],
+  "build_records_from_release": "build-records/",
+  "build_scripts": [
+    {
+      "path": "build/tools/build_ffmpeg_windows.py",
+      "sha256": "5f3cc0bcfeb13a8f412c1c6a2b053c05771c3e5bdcce5c4d3162d317fbdb8a4e"
+    },
+    {
+      "path": "build/tools/build_pyav_windows.py",
+      "sha256": "34bb406809982f66571e73ffd92073447d38c2ead8de26554a3ffa2420bfed15"
+    },
+    {
+      "path": "build/tools/fetch_pyav_source.py",
+      "sha256": "863e1a48f562e0959c323005cd3a4037bc5d259a5b0300f6d1109a59d9d8d006",
+      "note": "run by build_pyav_windows.py"
+    },
+    {
+      "path": "build/src/trdrop/packaging_windows.py",
+      "sha256": "6ec0bc140dc8bc90340bf59b822eb28025b0517fc9665133ef85ae1a0f01b400",
+      "note": "required by both build scripts (PE audit); MIT, build/LICENSE"
+    },
+    {
+      "path": "build/third_party/ffmpeg/manifest.windows-x64.json",
+      "sha256": "454b1cee82582afff0b19624ea5a1cfd75f903fe332ea7a0f4c380f3ec156420"
+    },
+    {
+      "path": "build/third_party/ffmpeg/pyav-profile.windows-x64.json",
+      "sha256": "4cd14f7b5530770141881a35b8c81425683c5288b6e6dd9afaa0cdcc2709c2e4"
+    },
+    {
+      "path": "build/third_party/ffmpeg/windows-deps.json",
+      "sha256": "e499c6b404011cde2f33fc7a757dfaa00dfa43749cda76f129e2899af5d93053"
+    },
+    {
+      "path": "build/third_party/pyav/manifest.json",
+      "sha256": "b225842987f14284612c143833869f0353d4f739449f19300090e9e1b0499460"
+    },
+    {
+      "path": "build/src/trdrop/export/ffmpeg_backend.py",
+      "sha256": "74ce8a039d904a9064001c1af50ae723ba533365b370e6734dba08e4d3b8672a",
+      "note": "stand-in written for the kit for the one application check that build_ffmpeg_windows.py imports"
+    },
+    {
+      "path": "build/tools/kit_inspect.py",
+      "sha256": "02b83a1dcae6a0119628b956c58fd9828d4a346d3bc6fed4320168543fe87147",
+      "note": "used by the stand-in"
+    }
+  ]
+}

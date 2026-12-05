@@ -1,0 +1,43 @@
+{
+  "source": "Microsoft.VC145.CRT",
+  "toolchain_redist_version": "14.52.37025",
+  "imported_runtime_dlls": [
+    "msvcp140.dll",
+    "msvcp140_1.dll",
+    "msvcp140_2.dll",
+    "vcruntime140.dll",
+    "vcruntime140_1.dll"
+  ],
+  "private_wheel_copies_kept": [
+    "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll"
+  ],
+  "replaced": [
+    "PySide6/MSVCP140.dll",
+    "PySide6/MSVCP140_1.dll",
+    "PySide6/MSVCP140_2.dll",
+    "PySide6/VCRUNTIME140.dll",
+    "PySide6/VCRUNTIME140_1.dll",
+    "shiboken6/MSVCP140.dll",
+    "shiboken6/VCRUNTIME140.dll",
+    "shiboken6/VCRUNTIME140_1.dll",
+    "VCRUNTIME140.dll",
+    "VCRUNTIME140_1.dll"
+  ],
+  "added": [
+    "msvcp140.dll",
+    "av/msvcp140.dll",
+    "msvcp140_1.dll",
+    "av/msvcp140_1.dll",
+    "msvcp140_2.dll",
+    "av/msvcp140_2.dll",
+    "av/vcruntime140.dll",
+    "av/vcruntime140_1.dll"
+  ],
+  "sha256": {
+    "msvcp140.dll": "59d325227321d52b9a523ea401ce6787a5d59f78229a0ff3a6f124e5d3445685",
+    "msvcp140_1.dll": "1c6522f4d005539109aa040f063659704bfda94a224142f50942573cfbcf7ec9",
+    "msvcp140_2.dll": "56318c983acc3914f8523be61f6b1f1c91e6c1ae4b6c531169882aa59baaec6b",
+    "vcruntime140.dll": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+    "vcruntime140_1.dll": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63"
+  }
+}

@@ -3,9 +3,10 @@
 This repository publishes the third-party sources, build configurations, build and install scripts, license texts
 and notices for Frame Timing Studio. It does not contain Frame Timing Studio itself or its source code.
 
-**Currently covered: the macOS (Apple silicon) release listed below. The Windows x64 materials are not published
-here yet.** If you received a copy for a release that is not listed, use the source materials or instructions
-supplied with it, or ask at the contact address.
+**Covered: the releases listed below.** Windows is covered only for the internal candidate build 10 (LGPL FFmpeg
+configuration); **no Windows materials for the extended encoders (x264, x265, SVT-AV1) are published here.** If you
+received a copy for a release or configuration that is not listed, use the source materials or instructions supplied
+with it, or ask at the contact address.
 
 Use **yoggypap@gmail.com** for source and library replacement requests. The components are licensed under their
 own terms (GNU GPL, GNU LGPL, BSD, MIT and others), listed per release. Access to source materials is
@@ -24,9 +25,12 @@ independent of application purchase, activation and acceptance of the Frame Timi
 
 | Release | OS / architecture | Components |
 | --- | --- | --- |
+| 1.0.0 (Build 10, internal candidate; see its folder) | Windows x64 | FFmpeg 9.0.2 LGPL programs and shared libraries with libvpl, nv-codec-headers, AMF headers and zlib; PyAV 18.1.0; Qt 6.11.0, PySide6 6.11.0 and Shiboken6 6.11.0 |
 | 1.0.0 (Build 9; builds 6 and 8 ship the same FFmpeg, PyAV and Qt binaries) | macOS arm64 | FFmpeg 9.0.2 LGPL programs; FFmpeg 9.0.2 LGPL shared libraries with PyAV 18.1.0; FFmpeg 9.0.2 GPL programs with x264 (b35605a), x265 4.3 and SVT-AV1 4.3.0; Qt 6.11.0, PySide6 6.11.0 and Shiboken6 6.11.0 |
 
 ## Getting the source archives
+
+The commands here are for macOS; for Windows see the README of its release folder.
 
 Download all files of the release
 [macos-arm64-1.0.0](https://github.com/yoggypap/fts-third-party-sources/releases/tag/macos-arm64-1.0.0)
@@ -41,7 +45,7 @@ awk '{print $2}' SHA256SUMS | while read -r name; do curl -fLO "$base/$name"; do
 shasum -a 256 -c SHA256SUMS
 ```
 
-## Building
+## Building (macOS)
 
 To rebuild a component, copy its archives into the cache folder named in its manifest (for example
 `build/third_party/ffmpeg/.cache/ffmpeg-9.0.2.tar.xz`, `build/third_party/ffmpeg-gpl/.cache/` for x264, x265 and

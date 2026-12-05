@@ -1,0 +1,791 @@
+{
+  "status": "passed",
+  "platform": "windows-x64",
+  "pyav_version": "18.1.0",
+  "ffmpeg_version": "9.0.2",
+  "ffmpeg_configuration": "--prefix=/usr/local --toolchain=msvc --arch=x86_64 --target-os=win64 --disable-everything --disable-autodetect --disable-network --disable-doc --disable-debug --disable-ffmpeg --disable-ffprobe --disable-ffplay --disable-static --enable-shared --enable-avcodec --enable-avdevice --enable-avfilter --enable-avformat --enable-avutil --enable-swresample --enable-swscale --enable-ffnvcodec --enable-nvenc --enable-amf --enable-libvpl --enable-d3d11va --enable-dxva2 --enable-zlib --enable-decoder='ffv1,h264,hevc,lagarith,mjpeg,prores,rawvideo,utvideo' --enable-encoder='ffv1,h264_amf,h264_nvenc,h264_qsv,hevc_amf,hevc_nvenc,hevc_qsv,prores_ks,rawvideo' --enable-parser='ffv1,h264,hevc,mjpeg,prores' --enable-demuxer='avi,matroska,mov' --enable-muxer='avi,matroska,mov,mp4' --enable-protocol=file --enable-filter='buffer,buffersink,format,null,scale' --extra-cflags=-MD --pkg-config-flags=--static",
+  "avcodec_license": "LGPL version 2.1 or later",
+  "license_mode": "LGPL-2.1-or-later FFmpeg shared libraries; separate from FFmpeg CLI",
+  "architecture": "x86_64",
+  "library_versions": {
+    "libavutil": [
+      61,
+      1,
+      102
+    ],
+    "libavcodec": [
+      63,
+      1,
+      102
+    ],
+    "libavformat": [
+      63,
+      1,
+      102
+    ],
+    "libavdevice": [
+      63,
+      1,
+      102
+    ],
+    "libavfilter": [
+      12,
+      1,
+      102
+    ],
+    "libswscale": [
+      10,
+      1,
+      102
+    ],
+    "libswresample": [
+      7,
+      1,
+      102
+    ]
+  },
+  "extension_module_count": 49,
+  "shared_library_count": 7,
+  "shared_libraries": [
+    "avcodec-63.dll",
+    "avdevice-63.dll",
+    "avfilter-12.dll",
+    "avformat-63.dll",
+    "avutil-61.dll",
+    "swresample-7.dll",
+    "swscale-10.dll"
+  ],
+  "required_format_capabilities": {
+    "avi": {
+      "input": true,
+      "output": true
+    },
+    "matroska": {
+      "input": true,
+      "output": true
+    },
+    "mov": {
+      "input": true,
+      "output": true
+    },
+    "mp4": {
+      "input": true,
+      "output": true
+    }
+  },
+  "forbidden_configuration_flags": [],
+  "forbidden_codec_registry_entries": [],
+  "libx264_libx265_file_presence": [],
+  "libx264_libx265_linked_dependencies": [],
+  "external_dependencies": [],
+  "native_binaries": [
+    {
+      "path": "av/_core.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "avcodec-63.dll",
+        "avdevice-63.dll",
+        "avutil-61.dll",
+        "avfilter-12.dll",
+        "swscale-10.dll",
+        "swresample-7.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/audio/codeccontext.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/audio/fifo.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/audio/format.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/audio/frame.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/audio/layout.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/audio/plane.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/audio/resampler.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/audio/stream.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/bitstream.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avcodec-63.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/buffer.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/codec/codec.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/codec/context.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/codec/hwaccel.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/container/core.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/container/input.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/container/output.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/container/pyio.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/container/streams.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/device.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "avdevice-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/dictionary.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/error.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/filter/context.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avfilter-12.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/filter/filter.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avfilter-12.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/filter/graph.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avfilter-12.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/filter/link.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avfilter-12.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/filter/loudnorm.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "avfilter-12.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/format.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/frame.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/index.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/logging.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/opaque.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/packet.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/plane.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/rational.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/sidedata/encparams.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/sidedata/motionvectors.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/sidedata/sidedata.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/stream.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/subtitles/codeccontext.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/subtitles/stream.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/subtitles/subtitle.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/utils.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/video/codeccontext.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/video/format.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/video/frame.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/video/plane.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/video/reformatter.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "swscale-10.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/video/stream.pyd",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "python3.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/avcodec-63.dll",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "ole32.dll",
+        "ADVAPI32.dll",
+        "MSVCP140.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/avdevice-63.dll",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avformat-63.dll",
+        "avutil-61.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/avfilter-12.dll",
+      "architecture": "x86_64",
+      "dependencies": [
+        "swscale-10.dll",
+        "avutil-61.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/avformat-63.dll",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avcodec-63.dll",
+        "avutil-61.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/avutil-61.dll",
+      "architecture": "x86_64",
+      "dependencies": [
+        "ADVAPI32.dll",
+        "ole32.dll",
+        "USER32.dll",
+        "bcrypt.dll",
+        "MSVCP140.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/swresample-7.dll",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll"
+      ]
+    },
+    {
+      "path": "av/swscale-10.dll",
+      "architecture": "x86_64",
+      "dependencies": [
+        "avutil-61.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ]
+    }
+  ],
+  "build": {}
+}

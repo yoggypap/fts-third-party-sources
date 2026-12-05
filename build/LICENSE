@@ -3,7 +3,7 @@ MIT License
 Copyright (c) 2026 Aleksandrov Vladimir Alexandrovich
 
 This license covers the build, install, inspection and verification scripts and the build manifests
-in this "build" directory that were written for Frame Timing Studio. It does not cover the license
+in this "build" directory (including the Python modules under src/) that were written for Frame Timing Studio. It does not cover the license
 texts under third_party/*/LICENSES, the third-party source archives, or any part of the Frame Timing
 Studio application. Third-party components keep their own licenses.
 

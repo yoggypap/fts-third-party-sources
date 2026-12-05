@@ -1,0 +1,74 @@
+Frame Timing Studio - Replacing the LGPL libraries and the FFmpeg programs
+Windows x64, version 1.0.0 (Build 10)
+
+PRELIMINARY. These instructions describe the application layout of this release. The
+complete procedure will be confirmed with the final release; until then follow the
+steps on a copy and keep the original application folder unchanged.
+
+The GNU Lesser General Public License lets you modify the Qt, Qt for Python (PySide6,
+Shiboken) and FFmpeg libraries used by Frame Timing Studio and run the application with
+your interface-compatible modified versions. You do not need permission from the
+licensor and you do not need to accept the Frame Timing Studio License Agreement to
+obtain or modify these libraries. Running the proprietary application itself still uses
+your ordinary Frame Timing Studio license and activation.
+
+1. Where the libraries are
+
+Inside the "Frame Timing Studio" folder, under "_internal":
+
+  Qt 6.11.0 libraries       PySide6\Qt6Core.dll, Qt6Gui.dll, Qt6Widgets.dll
+  Qt plugins                PySide6\plugins\ (platforms, styles, imageformats)
+  PySide6 6.11.0            PySide6\*.pyd, PySide6\pyside6.abi3.dll
+  Shiboken6 6.11.0          shiboken6\shiboken6.abi3.dll and the shiboken6 module
+                            beside it
+  FFmpeg 9.0.2 libraries    av\avcodec-*.dll, avdevice-*.dll, avfilter-*.dll,
+  used by PyAV              avformat-*.dll, avutil-*.dll, swresample-*.dll,
+                            swscale-*.dll
+  FFmpeg/FFprobe programs   Resources\ffmpeg\bin\ (LGPL configuration)
+  (separate executables)    Resources\ffmpeg-gpl\bin\ (GPL extended-encoder
+                            configuration, only when this release includes it)
+  Visual C++ runtime        vcruntime140*.dll, msvcp140*.dll and related DLLs at the
+                            top of _internal and in av\ (Microsoft redistributable
+                            files, not covered by the LGPL)
+
+The exact file names of this release are listed in compliance\windows-pe-audit.json.
+
+2. What you need
+
+* The corresponding source code and build configuration of this release (see
+  "Source materials for this release" in THIRD_PARTY_NOTICES.txt). Build your modified
+  library from them so that it keeps the same file name, the same exported interface
+  (ABI) and the same architecture (x64), with Microsoft Visual C++ and the C runtime
+  this release uses. The build files and tool versions of this release are in the
+  Windows x64 folder of the source materials.
+* A folder you can write to. If Frame Timing Studio is in a folder that only an
+  administrator can change, such as Program Files, copy it to a folder you own first.
+
+3. Steps (Windows)
+
+a) Close Frame Timing Studio. Copy the whole "Frame Timing Studio" folder, for example
+   to "Frame Timing Studio (modified)", and keep the original.
+b) In the copy, replace the library file listed in section 1 with your modified build.
+   Keep the file name.
+c) Start "Frame Timing Studio.exe" in the copy. This release is not code-signed, so no
+   signature has to be renewed. Windows SmartScreen or your security software may ask
+   you to confirm the start of the modified copy, as it may for the original.
+d) An update of Frame Timing Studio installs the original libraries again. Apply your
+   replacement to the updated folder in the same way.
+
+The FFmpeg and FFprobe programs are separate executables that Frame Timing Studio runs as
+subprocesses. You may use, modify and redistribute them under their licenses
+independently of Frame Timing Studio. Before it uses Resources\ffmpeg\bin\ffmpeg.exe,
+Frame Timing Studio checks that it reports FFmpeg 9.0.2, the configure arguments
+recorded in the manifest beside it and the components listed there, and that it has no
+GPL encoders, so that this configuration stays under the LGPL. A replacement built from
+the corresponding source, modified or not, with the same version, configure arguments
+and components is accepted there. FFprobe is used as it is, without this check. When
+this release includes the extended-encoder programs in Resources\ffmpeg-gpl\bin\,
+they are checked in the same way against their own manifest. Instead of them you can
+choose another FFmpeg build with x264, x265 and SVT-AV1 in the export settings; for
+such a build Frame Timing Studio checks only the components the export uses.
+
+4. Questions
+
+Email for library replacement and third-party source requests: yoggypap@gmail.com

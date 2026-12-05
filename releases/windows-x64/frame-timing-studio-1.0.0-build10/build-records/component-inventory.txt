@@ -1,0 +1,91 @@
+Frame Timing Studio for Windows x64 - third-party software inventory
+
+This inventory records package metadata and license files copied from the build
+environment. It is not a legal certification or a completed release review. The
+compliance/licenses directory next to the application contains the license texts.
+
+Application: Frame Timing Studio, originally based on TRDrop 1.2 by Alexander Isenko (MIT).
+A development build follows the project's pyproject.toml; the commercial build is
+licensed under its End-User License Agreement (LICENSE.txt and NOTICE.txt beside it).
+
+Bundled standalone FFmpeg CLI (_internal/Resources/ffmpeg/bin/ffmpeg.exe, ffprobe.exe):
+FFmpeg 9.0.2, LGPL-2.1-or-later, built with MSVC from the unmodified release source
+without GPL/nonfree/version3 flags. It is a separate program started as a child
+process. Compiled in: Intel libvpl 2.15 dispatcher (MIT, static) for Quick Sync;
+NVIDIA nv-codec-headers (MIT) and AMD AMF headers (MIT) for NVENC / AMF. The GPU
+driver libraries are loaded from the user's Windows installation at run time and are
+not distributed. The exact corresponding source archive, checksum, configure
+command, build configuration and license texts are in compliance/ffmpeg/.
+
+PyAV (BSD-3-Clause) is rebuilt from its source release against a separate set of
+project-built FFmpeg 9.0.2 shared libraries (LGPL-2.1-or-later, DLLs in _internal/av,
+same source archive; zlib statically linked). The PyAV binary wheel from PyPI, whose
+FFmpeg is GPL-licensed, is not used. Details in compliance/pyav/ and
+compliance/pyav-ffmpeg/. The LGPL DLLs can be replaced by compatible builds.
+
+The shipped PySide6-Essentials 6.11.0 bindings use the Qt 6.11.0 runtime (QtCore,
+QtGui, QtWidgets and the windows/offscreen/JPEG/TIFF/Windows-style plugins); the
+unused QtNetwork binding is excluded. PySide6-Essentials and shiboken6 wheel metadata
+lists LGPL-3.0-only, GPL-2.0-only or GPL-3.0-only alternatives; this inventory does
+not select or certify a license basis. Review the chosen PySide/Qt licensing route,
+Qt LGPL distribution requirements and source/relinking materials before any public
+release.
+
+The Microsoft Visual C++ runtime DLLs (vcruntime140*.dll, msvcp140*.dll) are
+redistributed from the redistributable folder of the Visual C++ toolchain used for
+the build (compliance/vc-runtime.json), under Microsoft's Visual C++ Redistributable
+terms. The Universal C Runtime is part of Windows 10 and 11.
+OpenCV, Numba and llvmlite are not distributed in this build.
+
+Python distributions:
+- Python 3.12.10: PSF-2.0 (copied license files: 1; compliance\licenses\Python-3.12.10)
+- av 18.1.0: BSD-3-Clause (copied license files: 3; compliance\licenses\av-18.1.0)
+- PySide6_Essentials 6.11.0: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only (copied license files: 1; compliance\licenses\PySide6_Essentials-6.11.0)
+- shiboken6 6.11.0: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only (copied license files: 1; compliance\licenses\shiboken6-6.11.0)
+- numpy 2.5.3: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 (copied license files: 17; compliance\licenses\numpy-2.5.3)
+- PyYAML 6.0.3: MIT (copied license files: 1; compliance\licenses\PyYAML-6.0.3)
+- pyinstaller 6.22.2: GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones) (copied license files: 1; compliance\licenses\pyinstaller-6.22.2)
+
+FFmpeg build dependencies (compiled into the FFmpeg builds):
+- nv-codec-headers n12.1.14.0: MIT, used by cli, pyav (compliance\licenses\nv-codec-headers-n12.1.14.0)
+- amf-headers v1.5.3: MIT, used by cli, pyav (compliance\licenses\amf-headers-v1.5.3)
+- libvpl v2.15.0: MIT, used by cli, pyav (compliance\licenses\libvpl-v2.15.0)
+- zlib 1.3.1: Zlib, used by pyav (compliance\licenses\zlib-1.3.1)
+
+Rust crates used to build trdrop_native (the analysis module), build-time crates included:
+- crate autocfg 1.5.1: Apache-2.0 OR MIT (compliance\licenses\rust-crates\autocfg-1.5.1)
+- crate crossbeam-deque 0.8.8: MIT OR Apache-2.0 (compliance\licenses\rust-crates\crossbeam-deque-0.8.8)
+- crate crossbeam-epoch 0.9.21: MIT OR Apache-2.0 (compliance\licenses\rust-crates\crossbeam-epoch-0.9.21)
+- crate crossbeam-utils 0.8.23: MIT OR Apache-2.0 (compliance\licenses\rust-crates\crossbeam-utils-0.8.23)
+- crate either 1.19.0: MIT OR Apache-2.0 (compliance\licenses\rust-crates\either-1.19.0)
+- crate heck 0.5.0: MIT OR Apache-2.0 (compliance\licenses\rust-crates\heck-0.5.0)
+- crate libc 0.2.191: MIT OR Apache-2.0 (compliance\licenses\rust-crates\libc-0.2.191)
+- crate matrixmultiply 0.3.11: MIT/Apache-2.0 (compliance\licenses\rust-crates\matrixmultiply-0.3.11)
+- crate ndarray 0.17.2: MIT OR Apache-2.0 (compliance\licenses\rust-crates\ndarray-0.17.2)
+- crate num-complex 0.4.6: MIT OR Apache-2.0 (compliance\licenses\rust-crates\num-complex-0.4.6)
+- crate num-integer 0.1.47: MIT OR Apache-2.0 (compliance\licenses\rust-crates\num-integer-0.1.47)
+- crate num-traits 0.2.19: MIT OR Apache-2.0 (compliance\licenses\rust-crates\num-traits-0.2.19)
+- crate numpy 0.30.0: BSD-2-Clause (compliance\licenses\rust-crates\numpy-0.30.0)
+- crate once_cell 1.21.4: MIT OR Apache-2.0 (compliance\licenses\rust-crates\once_cell-1.21.4)
+- crate portable-atomic 1.15.0: Apache-2.0 OR MIT (compliance\licenses\rust-crates\portable-atomic-1.15.0)
+- crate portable-atomic-util 0.2.8: Apache-2.0 OR MIT (compliance\licenses\rust-crates\portable-atomic-util-0.2.8)
+- crate proc-macro2 1.0.107: MIT OR Apache-2.0 (compliance\licenses\rust-crates\proc-macro2-1.0.107)
+- crate pyo3 0.30.1: MIT OR Apache-2.0 (compliance\licenses\rust-crates\pyo3-0.30.1)
+- crate pyo3-build-config 0.30.1: MIT OR Apache-2.0 (compliance\licenses\rust-crates\pyo3-build-config-0.30.1)
+- crate pyo3-ffi 0.30.1: MIT OR Apache-2.0 (compliance\licenses\rust-crates\pyo3-ffi-0.30.1)
+- crate pyo3-macros 0.30.1: MIT OR Apache-2.0 (compliance\licenses\rust-crates\pyo3-macros-0.30.1)
+- crate pyo3-macros-backend 0.30.1: MIT OR Apache-2.0 (compliance\licenses\rust-crates\pyo3-macros-backend-0.30.1)
+- crate quote 1.0.47: MIT OR Apache-2.0 (compliance\licenses\rust-crates\quote-1.0.47)
+- crate rawpointer 0.2.1: MIT/Apache-2.0 (compliance\licenses\rust-crates\rawpointer-0.2.1)
+- crate rayon 1.12.0: MIT OR Apache-2.0 (compliance\licenses\rust-crates\rayon-1.12.0)
+- crate rayon-core 1.13.0: MIT OR Apache-2.0 (compliance\licenses\rust-crates\rayon-core-1.13.0)
+- crate rustc-hash 2.1.3: Apache-2.0 OR MIT (compliance\licenses\rust-crates\rustc-hash-2.1.3)
+- crate syn 3.0.10: MIT OR Apache-2.0 (compliance\licenses\rust-crates\syn-3.0.10)
+- crate target-lexicon 0.13.6: Apache-2.0 WITH LLVM-exception (compliance\licenses\rust-crates\target-lexicon-0.13.6)
+- crate unicode-ident 1.0.27: (MIT OR Apache-2.0) AND Unicode-3.0 (compliance\licenses\rust-crates\unicode-ident-1.0.27)
+
+Qt includes additional third-party components; consult the copied upstream notices
+and license files before redistribution.
+Fjalla One Regular (the v1.2 upstream font file) is bundled under the SIL Open Font
+License 1.1. The copyright notice and full license are beside the font resource and in
+compliance/licenses/FjallaOne/OFL.txt.
