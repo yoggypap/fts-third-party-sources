@@ -1,0 +1,126 @@
+Frame Timing Studio — Third-Party Notices
+Release inventory: macOS arm64, version 1.0.0 (Build 9)
+
+The terms below apply to their respective components. The commercial Frame
+Timing Studio agreement and activation govern the proprietary portions of the
+application. Third-party grants and access to the materials required by those
+grants are independent of commercial activation, purchase and EULA acceptance.
+
+The license files cited below are in the accompanying licenses directory
+(compliance/licenses in a release package). Copyright statements and terms in
+the individual files apply. NOTICE.txt also reproduces the upstream TRDrop
+permission notice.
+
+TRDrop and Fjalla One
+---------------------
+TRDrop 1.2 compatibility material derives from the work of Alexander Isenko
+and other contributors at https://github.com/cirquit/trdrop/tree/a0b4563a076e336863f743ec92c1ee8221f5aba6.
+Copyright 2019 Alexander Isenko. See TRDrop/LICENSE for the complete MIT license.
+This attribution covers TRDrop-derived material including applicable ports
+and adaptations.
+
+Fjalla One Regular is copyright 2012 The Fjalla One Project Authors.
+The font from the TRDrop tree is used under the SIL Open Font License 1.1.
+See FjallaOne/OFL.txt and the copy distributed beside the font.
+Project: https://github.com/SorkinType/FjallaOne
+
+FFmpeg and FFprobe
+------------------
+FFmpeg copyright belongs to the FFmpeg developers and contributors. See
+https://ffmpeg.org/ and the individual copyright notices in the source.
+GNU license texts are in GNU/. FFmpeg upstream license information follows
+each configuration in FFmpeg-9.0.2/ and FFmpeg-extended-9.0.2/.
+
+* Main standalone FFmpeg and FFprobe programs, version 9.0.2. The FFmpeg
+  components in these programs are licensed under the GNU Lesser General
+  Public License version 2.1 or later.
+* FFmpeg shared libraries for PyAV, version 9.0.2. libavcodec, libavdevice,
+  libavfilter, libavformat, libavutil, libswresample and libswscale are
+  licensed under the GNU Lesser General Public License version 2.1 or
+  later. This configuration has its own build inputs and instructions.
+* Extended standalone FFmpeg and FFprobe programs, version 9.0.2. The
+  combined programs are distributed under the GNU General Public License,
+  version 2 or later. They incorporate x264 at
+  b35605ace3ddf7c1a5d67a2eb553f034aef41d55 and x265 4.3 under GPL version 2
+  or later, and SVT-AV1 4.3.0 under the BSD 3-Clause Clear License and
+  Alliance for Open Media Patent License 1.0. Separate upstream terms and
+  attributions are in FFmpeg-extended-9.0.2/. The extended programs run as
+  subprocesses, exchange standard media and file data with FTS, and may
+  be used, modified and redistributed under the applicable licenses.
+
+Qt and Qt for Python
+--------------------
+Qt 6.11.0 and Qt for Python 6.11.0 (PySide6 Essentials and Shiboken6).
+Copyright The Qt Company Ltd. and other contributors, as stated in the
+applicable source files. This build includes Qt Core, GUI, Widgets and D-Bus
+and the Cocoa, offscreen, macOS style, JPEG and TIFF plugins. The binding
+extensions and interface libraries load separately. The license basis for
+the distributed release is the GNU Lesser General Public License version 3 (LGPLv3). The GNU LGPLv3 and incorporated
+GPLv3 texts are in GNU/. Version-matched upstream license files and
+third-party attributions are in Qt-6.11.0/. They include notices for PCRE2,
+libpng, libjpeg-turbo, libtiff, HarfBuzz and FreeType. Their individual terms and the notices
+applicable to any additional bundled parts also apply.
+
+You may exercise the applicable LGPL rights to modify and install compatible
+libraries, relink and reverse engineer for debugging modifications. Source
+and replacement or relinking information for your release is below.
+
+Python components
+-----------------
+* PyAV 18.1.0, BSD 3-Clause. PyAV developers and contributors. See
+  av-18.1.0/licenses/. This application uses PyAV with separately built LGPL
+  FFmpeg shared libraries.
+* Python 3.12.14, Python Software Foundation License Version 2 and prior
+  Python licenses. See Python-3.12.14/LICENSE.txt. Frame Timing Studio's
+  package uses a copy of the Python build configuration with neutralized
+  installation paths. The Python runtime incorporates separately licensed
+  components including OpenSSL 3.5.8, Expat 2.8.4, SQLite 3.53.1,
+  libffi 3.4.8, bzip2 1.0.8, liblzma from XZ Utils 5.8.3 and
+  mpdecimal 4.0.0. See Python-3.12.14/standalone-20260901/. The CPython
+  vendored HACL*, KaRaMeL and BLAKE2 notices are in
+  Python-3.12.14/CPython-vendored/.
+* NumPy 2.5.3, copyright NumPy Developers and other contributors.
+  BSD-3-Clause and bundled notices under BSD, 0BSD, MIT, Zlib, CC0 and
+  other terms for the files identified by the upstream notices. See
+  numpy-2.5.3/licenses/. The inspected macOS extensions use system Accelerate.
+* PyYAML 6.0.3 and LibYAML 0.2.5, MIT. See PyYAML-6.0.3/licenses/ and
+  LibYAML-0.2.5/.
+* PyInstaller 6.22.2 bootloader and related files, GNU GPL version 2 or
+  later with the PyInstaller Bootloader Exception. Embedded run-time hooks
+  are Apache License 2.0. Copyright the PyInstaller Development Team,
+  Giovanni Bajo and other contributors, as stated in their files.
+  See pyinstaller-6.22.2/licenses/COPYING.txt for the exception and license
+  texts.
+
+Native runtime and updater
+--------------------------
+* Rust 1.99.1 standard library, compiler revision
+  58cf8f9c35b355199727627d07ae34a4e2846d67. Rust contributors' notices,
+  dual Apache-2.0/MIT terms with applicable exceptions and separate
+  bundled-code terms are in Rust-std-1.99.1/.
+* Cargo packages used to build the native module. See rust/BUILD6-CRATES.tsv
+  for versioned third-party package declarations and upstream origins,
+  and rust/<name>-<version>/ for the accompanying texts. The inventory also
+  records packages selected for build purposes or other targets. The
+  individual license terms apply to material carried in the product.
+* Sparkle 2.10.1. MIT and external licenses. Copyright Andy Matuschak,
+  Elgato Systems GmbH, Kornel Lesinski, Mayur Pawashe, C.W. Betts, Petroules
+  Corporation, Big Nerd Ranch and the contributors listed in the license.
+  The full acknowledgements, including bsdiff, sais-lite, Ed25519 and
+  SUSignatureVerifier, are in sparkle/LICENSE.txt.
+  Project: https://sparkle-project.org/
+
+Source materials for this release
+---------------------------------
+Third-party source materials for Frame Timing Studio are published at https://github.com/yoggypap/fts-third-party-sources; the source archives are the files of its releases. No account, activation, purchase or acceptance of the License Agreement is needed. The repository lists the application releases and platforms it covers. If yours is not listed there, use the source kit or the source access instructions supplied with your copy of Frame Timing Studio, or ask at the contact email below. If the extended FFmpeg programs were supplied with a GPLv2 written offer, follow the instructions accompanying that offer.
+How to replace the Qt, PySide6, Shiboken and FFmpeg libraries in your own copy of the
+application is described in compliance/REPLACING_LIBRARIES.txt, next to these notices.
+Email for third-party source requests: yoggypap@gmail.com
+
+Source materials are identified by application build, operating system,
+architecture and component. They include the corresponding source and
+build/install inputs for both FFmpeg CLI configurations and the FFmpeg
+libraries used by PyAV. Applicable Qt materials and the documented library
+replacement or relinking route must be included for the selected license.
+Any required licenses and source materials can be obtained without
+activating Frame Timing Studio.

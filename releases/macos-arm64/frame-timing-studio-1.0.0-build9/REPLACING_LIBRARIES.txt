@@ -1,0 +1,83 @@
+Frame Timing Studio - Replacing the LGPL libraries and the FFmpeg programs
+macOS arm64, version 1.0.0 (Build 9)
+
+PRELIMINARY. These instructions describe the application layout of this release. The
+complete procedure will be confirmed with the final, signed and notarized release; until
+then follow the steps on a copy and keep the original application unchanged.
+
+The GNU Lesser General Public License lets you modify the Qt, Qt for Python (PySide6,
+Shiboken) and FFmpeg libraries used by Frame Timing Studio and run the application with
+your interface-compatible modified versions. You do not need permission from the
+licensor and you do not need to accept the Frame Timing Studio License Agreement to
+obtain or modify these libraries. Running the proprietary application itself still uses
+your ordinary Frame Timing Studio license and activation.
+
+1. Where the libraries are
+
+Inside "Frame Timing Studio.app/Contents":
+
+  Qt 6.11.0 frameworks      Frameworks/PySide6/Qt/lib/QtCore.framework, QtGui.framework,
+                            QtWidgets.framework, QtDBus.framework
+  Qt plugins                Frameworks/PySide6/Qt/plugins/ (platforms, styles,
+                            imageformats)
+  PySide6 6.11.0            Frameworks/PySide6/*.abi3.so, libpyside6.abi3.6.11.dylib
+  Shiboken6 6.11.0          Frameworks/shiboken6/libshiboken6.abi3.6.11.dylib and the
+                            shiboken6 module beside it
+  FFmpeg 9.0.2 libraries    Frameworks/av/__dot__dylibs/libavcodec.63.dylib,
+  used by PyAV              libavdevice.63.dylib, libavfilter.12.dylib,
+                            libavformat.63.dylib, libavutil.61.dylib,
+                            libswresample.7.dylib, libswscale.10.dylib
+  FFmpeg/FFprobe programs   Resources/ffmpeg/bin/ (LGPL configuration)
+  (separate executables)    Resources/ffmpeg-gpl/bin/ (GPL extended-encoder
+                            configuration)
+
+Other names in Frameworks/ and Resources/ with the same file name are symbolic links to
+these files. Replace the file, not the link.
+
+2. What you need
+
+* The corresponding source code and build configuration of this release (see
+  "Source materials for this release" in THIRD_PARTY_NOTICES.txt). Build your modified
+  library from them so that it keeps the same install name, the same exported interface
+  (ABI) and the same architecture (arm64), with the macOS deployment target of this
+  release or lower.
+* The Xcode command line tools (for codesign).
+
+3. Steps (macOS)
+
+a) Quit Frame Timing Studio. Copy the application, for example to
+   ~/Applications/Frame Timing Studio (modified).app, and keep the original.
+b) In the copy, replace the library file listed in section 1 with your modified build.
+   Keep the file name.
+c) The replacement invalidates the code signature of the copy. Sign the replaced file
+   and then the whole copy with your own identity, or ad hoc:
+
+     codesign --force --sign - "<copy>.app/Contents/Frameworks/<replaced file>"
+     codesign --force --deep --sign - "<copy>.app"
+     codesign --verify --deep --strict "<copy>.app"
+
+   Your own signature does not need the licensor's signing key. The original
+   notarization does not apply to your modified copy; macOS may ask you to confirm
+   opening it (Control-click > Open, or System Settings > Privacy & Security).
+d) Start the copy normally. On the first start after the signature change macOS may ask
+   for permission to use the saved Frame Timing Studio items in your login keychain;
+   choose "Always Allow". Your activation key may be needed again.
+e) An update of Frame Timing Studio installs the original libraries again. Apply your
+   replacement to the updated copy in the same way.
+
+The FFmpeg and FFprobe programs are separate executables that Frame Timing Studio runs as
+subprocesses. You may use, modify and redistribute them under their licenses
+independently of Frame Timing Studio. Before it uses Resources/ffmpeg/bin/ffmpeg,
+Frame Timing Studio checks that it reports FFmpeg 9.0.2, the configure arguments
+recorded in the manifest beside it and the components listed there, and that it has no
+GPL encoders, so that this configuration stays under the LGPL. A replacement built from
+the corresponding source, modified or not, with the same version, configure arguments
+and components is accepted there. FFprobe is used as it is, without this check. The
+extended-encoder programs in Resources/ffmpeg-gpl/bin/ are checked in the same way
+against their own manifest. Instead of them you can choose another FFmpeg build with
+x264, x265 and SVT-AV1 in the export settings; for such a build Frame Timing Studio
+checks only the components the export uses.
+
+4. Questions
+
+Email for library replacement and third-party source requests: yoggypap@gmail.com

@@ -1,0 +1,116 @@
+{
+  "product": "Frame Timing Studio",
+  "version": "1.0.0",
+  "build": 9,
+  "os": "macOS",
+  "architecture": "arm64",
+  "note": "Build 9 ships the same third-party binaries as builds 6 and 8. The SHA-256 values below were re-measured in the Build 9 application on 2026-12-03 (ad-hoc signed internal candidate); re-check them on the final Developer ID signed release.",
+  "components": [
+    {
+      "component": "FFmpeg and FFprobe programs, LGPL configuration",
+      "license": "LGPL-2.1-or-later",
+      "shipped": {
+        "Contents/Resources/ffmpeg/bin/ffmpeg": "03afa0fd3f171b614e6ecc91106080b76b50838de64541f0fd9ef9516724e0c4",
+        "Contents/Resources/ffmpeg/bin/ffprobe": "d2c3a5284728c7698fa0e7e1c0b679370827c9d39d6236b274272be17cb66784"
+      },
+      "sources": [
+        {
+          "archive": "assets/ffmpeg-9.0.2.tar.xz",
+          "sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e"
+        }
+      ],
+      "patches": [],
+      "configuration": "releases/macos-arm64/frame-timing-studio-1.0.0-build9/ffmpeg-lgpl-cli/configure-command.txt",
+      "build_record": "releases/macos-arm64/frame-timing-studio-1.0.0-build9/ffmpeg-lgpl-cli/",
+      "build_script": "build/tools/build_ffmpeg.py (with build/third_party/ffmpeg/manifest.json)",
+      "license_texts": "build/third_party/ffmpeg/LICENSES/"
+    },
+    {
+      "component": "FFmpeg shared libraries for PyAV, LGPL configuration",
+      "license": "LGPL-2.1-or-later",
+      "shipped": {
+        "Contents/Frameworks/av/__dot__dylibs/libavutil.61.dylib": "c605c16d82e33a84bea6e753611fed2ee2b689e86cbfd5b003b41d5e7641a324",
+        "Contents/Frameworks/av/__dot__dylibs/": "libavcodec.63, libavdevice.63, libavfilter.12, libavformat.63, libavutil.61, libswresample.7, libswscale.10"
+      },
+      "sources": [
+        {
+          "archive": "assets/ffmpeg-9.0.2.tar.xz",
+          "sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e"
+        }
+      ],
+      "patches": [],
+      "configuration": "releases/macos-arm64/frame-timing-studio-1.0.0-build9/pyav-ffmpeg-shared/configure-command.txt",
+      "build_record": "releases/macos-arm64/frame-timing-studio-1.0.0-build9/pyav-ffmpeg-shared/",
+      "build_script": "build/tools/build_pyav_ffmpeg.py, build/tools/build_pyav_runtime.sh, build/tools/pkg-config-pyav, build/tools/relocate_pyav_macos.py (profile build/third_party/ffmpeg/pyav-profile.json)",
+      "license_texts": "build/third_party/ffmpeg/LICENSES/"
+    },
+    {
+      "component": "PyAV 18.1.0",
+      "license": "BSD-3-Clause",
+      "sources": [
+        {
+          "archive": "assets/av-18.1.0.tar.gz",
+          "sha256": "47bfc286e1bc9de7ab4681fc2b575cd2460a66919d31ffe1bd5aa54fae531a28"
+        }
+      ],
+      "patches": [],
+      "build_record": "releases/macos-arm64/frame-timing-studio-1.0.0-build9/pyav/",
+      "build_script": "build/tools/build_pyav_runtime.sh, build/tools/fetch_pyav_source.py",
+      "license_texts": "releases/macos-arm64/frame-timing-studio-1.0.0-build9/licenses/av-18.1.0/"
+    },
+    {
+      "component": "FFmpeg and FFprobe programs, GPL extended-encoder configuration (x264, x265, SVT-AV1)",
+      "license": "GPL-2.0-or-later",
+      "shipped": {
+        "Contents/Resources/ffmpeg-gpl/bin/ffmpeg": "1f5d4666ca716de5f3bc523a113ee6c51ae6e698458fde07dae2b8243df62112",
+        "Contents/Resources/ffmpeg-gpl/bin/ffprobe": "bd6192ffe8af515c56dcbf527191546d40c45cba74b75da075e6871c233321e6"
+      },
+      "sources": [
+        {
+          "archive": "assets/ffmpeg-9.0.2.tar.xz",
+          "sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e"
+        },
+        {
+          "archive": "assets/x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55.tar.gz",
+          "sha256": "4f1c35d11c7b09ca1a88affb914e1fc3daee888732786a66e51af4f786962c44"
+        },
+        {
+          "archive": "assets/x265_4.3.tar.gz",
+          "sha256": "83c53e4c8bbb8f1e33ed59e10a7d621d1d7801ca853910c3eb41f038b8ffb121"
+        },
+        {
+          "archive": "assets/SVT-AV1-v4.3.0.tar.bz2",
+          "sha256": "9223ce06e6172ad41357ed23b3b00f036e03794b86b0e20ea9ccb3f648b8955d"
+        }
+      ],
+      "patches": [],
+      "configuration": "releases/macos-arm64/frame-timing-studio-1.0.0-build9/ffmpeg-gpl-cli/configure-command.txt",
+      "build_record": "releases/macos-arm64/frame-timing-studio-1.0.0-build9/ffmpeg-gpl-cli/",
+      "build_script": "build/tools/build_ffmpeg_gpl.py (with build/third_party/ffmpeg-gpl/manifest.json)",
+      "license_texts": "build/third_party/ffmpeg-gpl/LICENSES/"
+    },
+    {
+      "component": "Qt 6.11.0 (Core, Gui, Widgets, D-Bus, plugins), PySide6 6.11.0, Shiboken6 6.11.0",
+      "license": "LGPL-3.0-only",
+      "sources": [
+        {
+          "archive": "assets/qtbase-everywhere-src-6.11.0.tar.xz",
+          "sha256": "231ad85979864d914dc9568a1b71c91d6cf20d7b2021d059103bf0eb51cb755e"
+        },
+        {
+          "archive": "assets/qtimageformats-everywhere-src-6.11.0.tar.xz",
+          "sha256": "d3adb02ac5e2fe24068dbdaee0d7cc68cc3fa8553291c1bfce77c9fe8e940cc8"
+        },
+        {
+          "archive": "assets/pyside-setup-everywhere-src-6.11.0.tar.xz",
+          "sha256": "48d5c44d7c3ed861055d5491486e6a220ef5006573cae01a5fae3fb69d786336"
+        }
+      ],
+      "patches": [],
+      "provenance": "releases/macos-arm64/frame-timing-studio-1.0.0-build9/qt-pyside6/PROVENANCE.md",
+      "license_texts": "releases/macos-arm64/frame-timing-studio-1.0.0-build9/licenses/Qt-6.11.0/ and releases/macos-arm64/frame-timing-studio-1.0.0-build9/licenses/GNU/"
+    }
+  ],
+  "replacement_instructions": "releases/macos-arm64/frame-timing-studio-1.0.0-build9/REPLACING_LIBRARIES.txt",
+  "other_components": "Other components under their own licenses (Python 3.12.14, NumPy, PyYAML/LibYAML, PyInstaller bootloader, Rust standard library and crates, Sparkle, Fjalla One, TRDrop): notices and license texts in releases/macos-arm64/frame-timing-studio-1.0.0-build9/licenses/; the PyInstaller bootloader is under the GNU GPL version 2 with the bootloader exception, see licenses/pyinstaller-6.22.2/."
+}

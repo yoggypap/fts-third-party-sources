@@ -1,0 +1,4 @@
+# Upstream source archives are GitHub release assets, not repository files.
+assets/*.tar.*
+.DS_Store
+__pycache__/

@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+
+: "${TRDROP_PYAV_FFMPEG_PREFIX:?set TRDROP_PYAV_FFMPEG_PREFIX to the shared FFmpeg prefix}"
+prefix=$TRDROP_PYAV_FFMPEG_PREFIX
+case " $* " in
+    *" libavformat "*) ;;
+    *) echo "PyAV asked for an unexpected FFmpeg package set: $*" >&2; exit 2 ;;
+esac
+
+printf '%s\n' "-I$prefix/include -L$prefix/lib -lavformat -lavcodec -lavdevice -lavutil -lavfilter -lswscale -lswresample"

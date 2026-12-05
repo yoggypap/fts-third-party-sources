@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "pyav_package": "<build-venv>/lib/python3.12/site-packages/av",
+  "shared_library_directory": "<build-venv>/lib/python3.12/site-packages/av/__dot__dylibs",
+  "extension_module_count": 49,
+  "shared_library_count": 7,
+  "shared_libraries": [
+    {
+      "name": "libavcodec.63.dylib",
+      "sha256": "0e954a8b91f5784388ecbbf5b94e04eb4758d478926d34937844cbfa6a47ffcc"
+    },
+    {
+      "name": "libavdevice.63.dylib",
+      "sha256": "fb64d18299a2e3781b80b6ffe935448a8b697300fed73a9088528a5c44cb5029"
+    },
+    {
+      "name": "libavfilter.12.dylib",
+      "sha256": "27e00d41c7e0f6c2f237f273ab77ea115acb6971e0a88b3daf167b4caa8a17e4"
+    },
+    {
+      "name": "libavformat.63.dylib",
+      "sha256": "a762d197ff085891407ada30ec9eb7fcabbb1d445690eed6f07b7e267332f2fb"
+    },
+    {
+      "name": "libavutil.61.dylib",
+      "sha256": "566995da38808d264beaeb8a5596b120baf06f20763af2e90e977ba4e50815b0"
+    },
+    {
+      "name": "libswresample.7.dylib",
+      "sha256": "6b07b956a5cf5f29999a04b15dd566cf49b3468b8f2627c35e2c7eac6f48892d"
+    },
+    {
+      "name": "libswscale.10.dylib",
+      "sha256": "2e1206028e2627709fa819f2a0432db9b4a19409fd19c8a33cd1557f4c7bc901"
+    }
+  ]
+}

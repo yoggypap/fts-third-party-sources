@@ -1,0 +1,38 @@
+ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers
+  built with Apple clang version 17.0.0 (clang-1700.0.13.5)
+  configuration: --prefix=/usr/local --cc=clang --arch=arm64 --disable-everything --disable-autodetect --disable-network --disable-doc --disable-debug --disable-ffplay --disable-shared --enable-static --enable-pic --enable-videotoolbox --enable-ffmpeg --enable-ffprobe --enable-avfilter --enable-swscale --enable-swresample --enable-encoder='aac,ffv1,flac,h264_videotoolbox,hevc_videotoolbox,pcm_s24le,prores_ks,prores_videotoolbox,rawvideo' --enable-decoder='aac,ac3,alac,ffv1,flac,h264,hevc,mp3,opus,pcm_f32le,pcm_s16be,pcm_s16le,pcm_s24be,pcm_s24le,pcm_s32be,pcm_s32le,pcm_u8,prores,rawvideo,vorbis' --enable-parser='aac,ac3,ffv1,flac,h264,hevc,mpegaudio,opus,vorbis' --enable-demuxer='avi,flac,matroska,mov,mp3,ogg,rawvideo,wav' --enable-muxer='matroska,mov,mp4,null,rawvideo,wav' --enable-protocol='file,pipe' --enable-filter='aformat,anull,apad,aresample,asetpts,atempo,atrim,buffer,buffersink,format,null,scale'
+  libavutil      61.  1.102 / 61.  1.102
+  libavcodec     63.  1.102 / 63.  1.102
+  libavformat    63.  1.102 / 63.  1.102
+  libavdevice    63.  1.102 / 63.  1.102
+  libavfilter    12.  1.102 / 12.  1.102
+  libswscale     10.  1.102 / 10.  1.102
+  libswresample   7.  1.102 /  7.  1.102
+Filters:
+  T.. = Timeline support
+  .S. = Slice threading
+  A = Audio input/output
+  V = Video input/output
+  N = Dynamic number and/or type of input/output
+  | = Source or sink filter
+  ------
+ .. aformat           A->A       Convert the input audio to one of the specified formats.
+ .. anull             A->A       Pass the source unchanged to the output.
+ T. apad              A->A       Pad audio with silence.
+ .. aresample         A->A       Resample audio data.
+ .. asetpts           A->A       Set PTS for the output audio frame.
+ .. atempo            A->A       Adjust audio tempo.
+ .. atrim             A->A       Pick one continuous section from the input, drop the rest.
+ .. crop              V->V       Crop the input video.
+ .. format            V->V       Convert the input video to one of the specified pixel formats.
+ TS hflip             V->V       Horizontally flip the input video.
+ .. null              V->V       Pass the source unchanged to the output.
+ TS rotate            V->V       Rotate the input image.
+ .. scale             V->V       Scale the input video size and/or convert the image format.
+ .S transpose         V->V       Transpose input video.
+ .. trim              V->V       Pick one continuous section from the input, drop the rest.
+ T. vflip             V->V       Flip the input video vertically.
+ .. abuffer           |->A       Buffer audio frames, and make them accessible to the filterchain.
+ .. buffer            |->V       Buffer video frames, and make them accessible to the filterchain.
+ .. abuffersink       A->|       Buffer audio frames, and make them available to the end of the filter graph.
+ .. buffersink        V->|       Buffer video frames, and make them available to the end of the filter graph.

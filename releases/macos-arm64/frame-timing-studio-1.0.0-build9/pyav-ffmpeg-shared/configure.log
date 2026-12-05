@@ -1,0 +1,85 @@
+install prefix            /usr/local
+source path               .
+C compiler                clang
+C library                 
+ARCH                      aarch64 (generic)
+big-endian                no
+runtime cpu detection     yes
+NEON enabled              yes
+DOTPROD enabled           yes
+I8MM enabled              yes
+PMULL enabled             yes
+EOR3 enabled              yes
+SVE enabled               yes
+SVE2 enabled              yes
+SME enabled               yes
+SME-I16I64 enabled        yes
+SME2 enabled              yes
+debug symbols             no
+strip symbols             yes
+optimize for size         no
+optimizations             yes
+static                    no
+shared                    yes
+network support           no
+threading support         pthreads
+safe bitstream reader     yes
+texi2html enabled         no
+perl enabled              yes
+pod2man enabled           yes
+makeinfo enabled          no
+makeinfo supports HTML    no
+experimental features     yes
+xmllint enabled           yes
+
+External libraries:
+zlib
+
+External libraries providing hardware acceleration:
+videotoolbox
+
+Libraries:
+avcodec                 avformat                swscale
+avdevice                avutil
+avfilter                swresample
+
+Programs:
+
+Enabled decoders:
+ffv1                    lagarith                rawvideo
+h264                    mjpeg                   utvideo
+hevc                    prores
+
+Enabled encoders:
+ffv1                    hevc_videotoolbox       rawvideo
+h264_videotoolbox       prores_ks
+
+Enabled hwaccels:
+
+Enabled parsers:
+ac3                     h264                    mjpeg
+ffv1                    hevc                    prores
+
+Enabled demuxers:
+avi                     matroska                mov
+
+Enabled muxers:
+avi                     mov
+matroska                mp4
+
+Enabled protocols:
+file
+
+Enabled filters:
+format                  null                    scale
+
+Enabled bsfs:
+aac_adtstoasc           pgs_frame_merge         vp9_superframe
+
+Enabled indevs:
+
+Enabled outdevs:
+
+License: LGPL version 2.1 or later
+
+WARNING: pkg-config not found, library detection may fail.
