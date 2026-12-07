@@ -1,0 +1,157 @@
+{
+  "_comment": "Source materials for the extended-encoder FFmpeg programs (x264, x265, SVT-AV1; GPL) that the local Windows x64 control builds 4 to 8 of Frame Timing Studio 1.0.0 carry. NOT an official release: no release candidate or build 10 carries them (build 10 was built with --extended 0).",
+  "release": {
+    "application": "Frame Timing Studio",
+    "platform": "windows-x64",
+    "profile": "commercial (local control builds, not distributed)",
+    "official_release": false,
+    "folder": "releases/windows-x64/extended-encoders-local-control-builds",
+    "shipped_in": [
+      {
+        "control_build": 4,
+        "source_commit": "b7675734"
+      },
+      {
+        "control_build": 5,
+        "source_commit": "9690fae2"
+      },
+      {
+        "control_build": 6,
+        "source_commit": "40f99bcc"
+      },
+      {
+        "control_build": 7,
+        "source_commit": "cdf29a9e"
+      },
+      {
+        "control_build": 8,
+        "source_commit": "28f4e990"
+      }
+    ],
+    "note": "The control builds numbered 4 to 8 are local checkpoints of the Windows port, all carrying the same two programs (identical SHA-256, checked in each build folder). They are not the application releases listed elsewhere in this kit and were not offered to customers."
+  },
+  "binaries": {
+    "path_in_application": "_internal\\Resources\ffmpeg-gpl\bin\\",
+    "ffmpeg.exe": {
+      "sha256": "4b7c04343c819afd53ec9505ab0c2b803df3eb3ad150abe5b3521bcf88582f16",
+      "size_bytes": 26043904
+    },
+    "ffprobe.exe": {
+      "sha256": "9eabcac9950e766419d24b17a0f7218d02715d677e33fa15a0440d5e16295067",
+      "size_bytes": 25811456
+    },
+    "built_at_utc": "2026-12-04T14:43:49.521352+00:00",
+    "source_date_epoch": 1789698575,
+    "license": "GPL-2.0-or-later (FFmpeg built with --enable-gpl; x264 and x265 GPL-2.0-or-later; SVT-AV1 BSD-3-Clause-Clear + AOMedia Patent License 1.0)",
+    "linkage": "static, /MT (no C++ or codec DLLs); imports Windows system DLLs only",
+    "imports": {
+      "ffmpeg.exe": [
+        "ADVAPI32.dll",
+        "bcrypt.dll",
+        "PSAPI.DLL",
+        "SHELL32.dll",
+        "KERNEL32.dll"
+      ],
+      "ffprobe.exe": [
+        "ADVAPI32.dll",
+        "bcrypt.dll",
+        "SHELL32.dll",
+        "KERNEL32.dll"
+      ]
+    },
+    "separate_program": "The application starts these programs as child processes through command-line arguments and a raw-frame pipe; it never links them."
+  },
+  "toolchain": {
+    "windows": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "VCToolsVersion": "14.44.35207",
+    "WindowsSDKVersion": "10.0.26100.0",
+    "VSCMD_VER": "17.14.7",
+    "cmake": "cmake version 3.31.6-msvc6",
+    "ninja": "1.12.1",
+    "msys2": "msys2-base-x86_64-20260927: make 4.4.1-3, nasm 3.02-1, pkgconf 3.0.11-1, diffutils 3.12-1, bash 5.3.020-1, msys2-runtime 3.6.10-5",
+    "compiler_banner": "Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35211 for x64",
+    "build_machine": "Windows 11 (10.0.26300), x64, local, not a CI runner"
+  },
+  "sources": [
+    {
+      "component": "FFmpeg",
+      "version": "9.0.2",
+      "license": "GPL-2.0-or-later in this configuration",
+      "archive": "ffmpeg-9.0.2.tar.xz",
+      "url": "https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz",
+      "sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e",
+      "modified": false,
+      "origin": "kit assets/, same archive as the LGPL configuration and macOS"
+    },
+    {
+      "component": "x264",
+      "version": "git b35605ace3ddf7c1a5d67a2eb553f034aef41d55",
+      "license": "GPL-2.0-or-later",
+      "archive": "x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55-windows-crlf.tar.gz",
+      "build_script_expects": "third_party/ffmpeg-gpl/.cache/x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55.tar.gz",
+      "git_url": "https://code.videolan.org/videolan/x264.git",
+      "sha256": "65187fb65312f1108771d96d82451c75c88f8687275aeb4b38e320919c386fbc",
+      "modified": false,
+      "note": "`git archive` of the pinned revision made on the Windows computer with Git's automatic line-ending conversion on: 270 text files have CRLF line endings. Apart from line endings the content is identical to the macOS archive x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55.tar.gz (SHA-256 4f1c35d1...962c44, same file list, modes and times); that archive is also in this kit. The Windows programs were built from the file named here."
+    },
+    {
+      "component": "x265",
+      "version": "4.3",
+      "license": "GPL-2.0-or-later",
+      "archive": "x265_4.3.tar.gz",
+      "url": "https://github.com/Multicorewareinc/x265/releases/download/4.3/x265_4.3.tar.gz",
+      "sha256": "83c53e4c8bbb8f1e33ed59e10a7d621d1d7801ca853910c3eb41f038b8ffb121",
+      "modified": false,
+      "origin": "kit assets/ (same as macOS)"
+    },
+    {
+      "component": "SVT-AV1",
+      "version": "4.3.0",
+      "license": "BSD-3-Clause-Clear + AOMedia Patent License 1.0",
+      "archive": "SVT-AV1-v4.3.0.tar.bz2",
+      "url": "https://gitlab.com/AOMediaCodec/SVT-AV1/-/archive/v4.3.0/SVT-AV1-v4.3.0.tar.bz2",
+      "sha256": "9223ce06e6172ad41357ed23b3b00f036e03794b86b0e20ea9ccb3f648b8955d",
+      "modified": false,
+      "origin": "kit assets/ (same as macOS)"
+    }
+  ],
+  "source_patches": [],
+  "configure_command": "build-records/configure-command.txt",
+  "build_scripts": {
+    "build/tools/build_ffmpeg_gpl_windows.py": {
+      "sha256": "44891598b01c544921d57716f13af09ad425e1bb89d2120ecd361a16d6d88e3d",
+      "note": "Kit copy. Differs from the script that built the programs (sha256 b814dcfb632e803ebcd05f6c989e33d5ad81ec85cc460c165c513aa457476226) in two lines only: the audit imports `kit_inspect` instead of the application's `trdrop.export.ffmpeg_extended`, plus one comment. FFmpeg, x264, x265 and SVT-AV1 are configured and compiled identically."
+    },
+    "build/tools/build_ffmpeg_gpl.py": {
+      "sha256": "ab721f1ff89e49075b0fa097dce5a64362351e0f757e406afa03cc4dc1143dd5",
+      "note": "pinned-source helpers shared with macOS (kit copy; one import differs from the application's)"
+    },
+    "build/tools/build_ffmpeg_windows.py": {
+      "sha256": "6b3eb4108e71682519cc979b354706f2ed336c77d6d588c23c6573f2b08d34d0",
+      "note": "MSVC / MSYS2 helpers; identical to the file that built the programs (sha256 6b3eb4108e71682519cc979b354706f2ed336c77d6d588c23c6573f2b08d34d0)"
+    },
+    "build/tools/kit_inspect.py": {
+      "sha256": "e9ca88f69a47f8401365db55c7839da65d65bc9df3cca418e4b3c7c21af6c608"
+    },
+    "build/src/trdrop/packaging_windows.py": {
+      "sha256": "a9c13e79a4ebb213f1915cd5c9295f26170f7c8b05d851a56fe68f21d656f267",
+      "note": "PE reader, MIT, no application logic"
+    },
+    "build/third_party/ffmpeg-gpl/manifest.windows-x64.json": {
+      "sha256": "fd977261738fc4861beab9bafa9c5a7da18b0423c62ed460d3d13aa894de5591",
+      "note": "identical to the manifest recorded in every control build (fd977261...)"
+    }
+  },
+  "build_records": "build-records/",
+  "licenses": "licenses/FFmpeg-extended-9.0.2/",
+  "not_in_this_folder": [
+    "the programs themselves (SHA-256 above)",
+    "any Frame Timing Studio code, native module, protection material, key or license data"
+  ],
+  "limits": [
+    "Not an official release; build 10 does not contain these programs.",
+    "The original build logs were not kept; the configure command, -buildconf output, audit report and the SHA-256 of every input are.",
+    "A byte-identical rebuild is not claimed unless BUILDING.md says it was shown."
+  ]
+}

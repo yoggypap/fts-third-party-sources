@@ -136,4 +136,5 @@ def audit_extended_binary(executable: Path | str, *, manifest: dict, pinned: boo
     return {"executable": str(path), "ffmpeg_version": info.version, "pinned": pinned,
             "license_mode": "GPL-2.0-or-later" if "--enable-gpl" in info.flags else "unknown",
             "configuration_flags": list(info.flags),
-            "extended_encoders": sorted(info.encoders.intersection(EXTENDED_ENCODERS)), "audit": "passed"}
+            "extended_encoders": sorted(info.encoders.intersection(EXTENDED_ENCODERS)), "audit": "passed",
+            "_info": info}  # "_info": for the Windows script, which reads the encoder list; keys with "_" are not recorded

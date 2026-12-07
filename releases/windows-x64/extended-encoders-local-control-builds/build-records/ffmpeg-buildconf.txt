@@ -1,0 +1,33 @@
+
+  configuration:
+    --prefix=/usr/local
+    --toolchain=msvc
+    --arch=x86_64
+    --target-os=win64
+    --disable-everything
+    --disable-autodetect
+    --disable-network
+    --disable-doc
+    --disable-debug
+    --disable-ffplay
+    --disable-shared
+    --enable-static
+    --enable-ffmpeg
+    --enable-ffprobe
+    --enable-avfilter
+    --enable-swscale
+    --enable-swresample
+    --enable-gpl
+    --enable-libx264
+    --enable-libx265
+    --enable-libsvtav1
+    --pkg-config-flags=--static
+    --enable-encoder='aac,ffv1,flac,libsvtav1,libx264,libx265,pcm_s24le,prores_ks,rawvideo'
+    --enable-decoder='aac,ac3,alac,eac3,ffv1,flac,h264,hevc,mp3,opus,pcm_f32le,pcm_s16be,pcm_s16le,pcm_s24be,pcm_s24le,pcm_s32be,pcm_s32le,pcm_u8,prores,rawvideo,vorbis'
+    --enable-parser='aac,ac3,ffv1,flac,h264,hevc,mpegaudio,opus,vorbis'
+    --enable-demuxer='avi,flac,matroska,mov,mp3,ogg,rawvideo,wav'
+    --enable-muxer='matroska,mov,mp4,null,rawvideo,wav'
+    --enable-protocol='file,pipe'
+    --enable-filter='aformat,anull,apad,aresample,asetpts,atempo,atrim,buffer,buffersink,format,null,scale'
+
+Exiting with exit code 0

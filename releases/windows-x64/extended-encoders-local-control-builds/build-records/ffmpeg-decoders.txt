@@ -1,0 +1,31 @@
+Decoders:
+ V..... = Video
+ A..... = Audio
+ S..... = Subtitle
+ .F.... = Frame-level multithreading
+ ..S... = Slice-level multithreading
+ ...X.. = Codec is experimental
+ ....B. = Supports draw_horiz_band
+ .....D = Supports direct rendering method 1
+ ------
+ VFS..D ffv1                 FFmpeg video codec #1
+ VFS..D h264                 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10
+ VFS..D hevc                 HEVC (High Efficiency Video Coding)
+ VFS..D prores               Apple ProRes (iCodec Pro)
+ V..... rawvideo             raw video
+ A....D aac                  AAC (Advanced Audio Coding)
+ A....D ac3                  ATSC A/52A (AC-3)
+ AF...D alac                 ALAC (Apple Lossless Audio Codec)
+ A....D eac3                 ATSC A/52B (AC-3, E-AC-3)
+ AF...D flac                 FLAC (Free Lossless Audio Codec)
+ A....D mp3                  MP3 (MPEG audio layer 3)
+ A....D opus                 Opus
+ A....D pcm_f32le            PCM 32-bit floating point little-endian
+ A....D pcm_s16be            PCM signed 16-bit big-endian
+ A....D pcm_s16le            PCM signed 16-bit little-endian
+ A....D pcm_s24be            PCM signed 24-bit big-endian
+ A....D pcm_s24le            PCM signed 24-bit little-endian
+ A....D pcm_s32be            PCM signed 32-bit big-endian
+ A....D pcm_s32le            PCM signed 32-bit little-endian
+ A....D pcm_u8               PCM unsigned 8-bit
+ A....D vorbis               Vorbis
