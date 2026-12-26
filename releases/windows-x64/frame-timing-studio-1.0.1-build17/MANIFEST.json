@@ -1,0 +1,112 @@
+{
+ "product": "Frame Timing Studio",
+ "version": "1.0.1",
+ "build": 17,
+ "os": "Windows",
+ "architecture": "x64",
+ "status": "Released.",
+ "update_archive_sha256": "3bbdd1caf1e9486b7072b2dd377522c4631b444ba715453f651b10e0361c35fd",
+ "code_signed": false,
+ "shipped_sha256": {
+  "_internal/PySide6/Qt6Core.dll": "89383ca8aa134bd228eac80c879e4048d2f7982f646eda53fee35547c20d0c3c",
+  "_internal/PySide6/Qt6Gui.dll": "5731a1d41f60ab686859943225848973726f4b00fd5e8e420453a12b1a2d1b95",
+  "_internal/PySide6/Qt6Widgets.dll": "0bc3f3d90e6090023210887ea5748d0b0800727cb407bef5090aa338089ea22a",
+  "_internal/PySide6/opengl32sw.dll": "f67385109e5e5f195034243ab57e6d162c0ee972a58c2bd528da02d97c5aea53",
+  "_internal/PySide6/plugins/imageformats/qico.dll": "740fb392ede2f70ee1d0ac0f5ee56e1fa29db8cf319e0efc40466712048d6933",
+  "_internal/PySide6/plugins/imageformats/qjpeg.dll": "a00273bbd70e9582989e09c11c15c92ea32402798a0980b1e00ef9d55fd87d1a",
+  "_internal/PySide6/plugins/imageformats/qtiff.dll": "a3c9b982d9332f78fd131725d7a7cb43fd0728e1ce87278539819deda693fbc8",
+  "_internal/PySide6/plugins/platforms/qoffscreen.dll": "53b6c5447c1055d75be99e17b2e84bae323ef6da2954cf8f874eeb8009aa0159",
+  "_internal/PySide6/plugins/platforms/qwindows.dll": "f857f6b5675bf70ce582fb166108285f31870a83d87b44bbc4b6da98a10b687b",
+  "_internal/PySide6/plugins/styles/qmodernwindowsstyle.dll": "b6cef67376d8fd43a73e7ebe8745634f3ab2bbf42790c699b3aa1a95d8c512b4",
+  "_internal/PySide6/pyside6.abi3.dll": "1d737937c8335025d5a3cd44fecc70000a8fd2e46bb8e1f031f2bd16cbd9b5c0",
+  "_internal/Resources/ffmpeg/bin/ffmpeg.exe": "8deb9ceef6125221cc52d96405918751a2826fe9d8c75ef6b22749259a51b886",
+  "_internal/Resources/ffmpeg/bin/ffprobe.exe": "5f22137d6fae220b32d4f760598f375832a489c121524c1501471011fd28b8ab",
+  "_internal/Resources/ffmpeg-gpl/bin/ffmpeg.exe": "4b7c04343c819afd53ec9505ab0c2b803df3eb3ad150abe5b3521bcf88582f16",
+  "_internal/Resources/ffmpeg-gpl/bin/ffprobe.exe": "9eabcac9950e766419d24b17a0f7218d02715d677e33fa15a0440d5e16295067",
+  "_internal/av/avcodec-63.dll": "b7370d79a49440be9f936aa78c1b12ce89e9240f7960558d10de2b6d87b1706a",
+  "_internal/av/avdevice-63.dll": "fcfb7b52fcd6dc0d4d08061c41ddd39bcfa9428394c17f643e5d7b8dc17b620c",
+  "_internal/av/avfilter-12.dll": "03f647cbc676e18ac90c0e919b3fea8ebdbef9195f83a925d178221f03d63215",
+  "_internal/av/avformat-63.dll": "cf74d84d4b8354c4b896841004f223baf74aacbc51ba56eb3820ba97e24d262f",
+  "_internal/av/avutil-61.dll": "3828dd615102e53ae4750bd43c64871ed71f8bdb50dd559f1714d2507659d29d",
+  "_internal/av/msvcp140.dll": "0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9",
+  "_internal/av/msvcp140_1.dll": "bfad5aef4c63a669e3c140655cdfdf395b6c979b400a447bd5dcb65ed8826c3d",
+  "_internal/av/msvcp140_2.dll": "3ea06f0ee098b4823cb79599df3780e7f23cce52c19aac31d2a0d47efe33a5e9",
+  "_internal/av/swresample-7.dll": "461e746f354e33b2f3d999eaca5d5d32ddb2bd63a3bf3aea569d84577c48e2b7",
+  "_internal/av/swscale-10.dll": "b2cecbfc7e9386af4ad7b3448463d022071433b9326f96b62f15b8ddff7a8c0a",
+  "_internal/av/vcruntime140.dll": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066",
+  "_internal/av/vcruntime140_1.dll": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f",
+  "_internal/shiboken6/shiboken6.abi3.dll": "7c94a10ac0b916fbf46ec7494aa578064d63636737e7081c6b969716c7dc7c9f"
+ },
+ "sources": [
+  {
+   "archive": "AMF-headers-v1.5.3.tar.gz",
+   "sha256": "0f521ad98041f8001147cded4a660127f18b1c27a801a5cd691bda1fa48381be",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/AMF-headers-v1.5.3.tar.gz"
+  },
+  {
+   "archive": "SVT-AV1-v4.3.0.tar.bz2",
+   "sha256": "9223ce06e6172ad41357ed23b3b00f036e03794b86b0e20ea9ccb3f648b8955d",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-extended-encoders-control/SVT-AV1-v4.3.0.tar.bz2"
+  },
+  {
+   "archive": "av-18.1.0.tar.gz",
+   "sha256": "47bfc286e1bc9de7ab4681fc2b575cd2460a66919d31ffe1bd5aa54fae531a28",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/av-18.1.0.tar.gz"
+  },
+  {
+   "archive": "ffmpeg-9.0.2.tar.xz",
+   "sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/ffmpeg-9.0.2.tar.xz"
+  },
+  {
+   "archive": "libvpl-2.15.0.tar.gz",
+   "sha256": "7218c3b8206b123204c3827ce0cf7c008d5c693c1f58ab461958d05fe6f847b3",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/libvpl-2.15.0.tar.gz"
+  },
+  {
+   "archive": "mesa-11.2.2.tar.xz",
+   "sha256": "40e148812388ec7c6d7b6657d5a16e2e8dabba8b97ddfceea5197947647bdfb4",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/mesa-11.2.2.tar.xz"
+  },
+  {
+   "archive": "nv-codec-headers-n12.1.14.0.tar.gz",
+   "sha256": "2fefaa227d2a3b4170797796425a59d1dd2ed5fd231db9b4244468ba327acd0b",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/nv-codec-headers-n12.1.14.0.tar.gz"
+  },
+  {
+   "archive": "pyside-setup-everywhere-src-6.11.0.tar.xz",
+   "sha256": "48d5c44d7c3ed861055d5491486e6a220ef5006573cae01a5fae3fb69d786336",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/pyside-setup-everywhere-src-6.11.0.tar.xz"
+  },
+  {
+   "archive": "qtbase-everywhere-src-6.11.0.tar.xz",
+   "sha256": "231ad85979864d914dc9568a1b71c91d6cf20d7b2021d059103bf0eb51cb755e",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/qtbase-everywhere-src-6.11.0.tar.xz"
+  },
+  {
+   "archive": "qtimageformats-everywhere-src-6.11.0.tar.xz",
+   "sha256": "d3adb02ac5e2fe24068dbdaee0d7cc68cc3fa8553291c1bfce77c9fe8e940cc8",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/qtimageformats-everywhere-src-6.11.0.tar.xz"
+  },
+  {
+   "archive": "x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55-windows-crlf.tar.gz",
+   "sha256": "65187fb65312f1108771d96d82451c75c88f8687275aeb4b38e320919c386fbc",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-extended-encoders-control/x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55-windows-crlf.tar.gz"
+  },
+  {
+   "archive": "x265_4.3.tar.gz",
+   "sha256": "83c53e4c8bbb8f1e33ed59e10a7d621d1d7801ca853910c3eb41f038b8ffb121",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-extended-encoders-control/x265_4.3.tar.gz"
+  },
+  {
+   "archive": "zlib-1.3.1.tar.gz",
+   "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/zlib-1.3.1.tar.gz"
+  }
+ ],
+ "build_scripts": "build/ (MIT, build/LICENSE): tools/build_ffmpeg_windows.py, tools/build_ffmpeg_gpl_windows.py, tools/build_pyav_windows.py",
+ "build_records": "build-records/ (the PE audit is an excerpt without the proprietary files)",
+ "license_texts": "licenses/",
+ "replacement_instructions": "REPLACING_LIBRARIES.txt",
+ "gpl_programs": "The same, byte for byte, as in releases/windows-x64/extended-encoders-local-control-builds/."
+}

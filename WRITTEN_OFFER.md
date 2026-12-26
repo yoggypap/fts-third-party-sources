@@ -29,3 +29,25 @@ written-offer route. It covers FFmpeg 9.0.2 in the extended-encoder configuratio
 b35605ace3ddf7c1a5d67a2eb553f034aef41d55), x265 4.3 and SVT-AV1 4.3.0 code, the configuration, the scripts and the
 license texts listed in `releases/windows-x64/extended-encoders-local-control-builds/`. Email
 **yoggypap@gmail.com** and mention Windows x64 if known. These builds are not an official release.
+
+---
+
+Frame Timing Studio 1.0.1 (Build 18), macOS arm64 (GNU General Public License version 2, section 3(b)).
+
+This offer is the same offer, from the same person and with the same terms, for copies of the extended-encoder
+programs of this build supplied under this written-offer route. It covers FFmpeg 9.0.2 in the extended-encoder
+configuration with the linked x264 (revision b35605ace3ddf7c1a5d67a2eb553f034aef41d55), x265 4.3 and SVT-AV1 4.3.0
+code, the configuration, the scripts and the license texts listed in
+`releases/macos-arm64/frame-timing-studio-1.0.1-build18/`. Email **yoggypap@gmail.com** and mention Build 18 for macOS
+arm64 if known.
+
+---
+
+Frame Timing Studio 1.0.0 (Build 16), 1.0.1 (Build 17) and 1.0.2 (Build 19), Windows x64 (GNU General Public License
+version 2, section 3(b)).
+
+This offer is the same offer, from the same person and with the same terms, for copies of the Windows extended-encoder
+programs `ffmpeg.exe` and `ffprobe.exe` of these builds supplied under this written-offer route. It covers FFmpeg 9.0.2
+in the extended-encoder configuration with the linked x264 (revision b35605ace3ddf7c1a5d67a2eb553f034aef41d55),
+x265 4.3 and SVT-AV1 4.3.0 code, the configuration, the scripts and the license texts listed in the folders of these
+builds under `releases/windows-x64/`. Email **yoggypap@gmail.com** and mention the build number if known.

@@ -1,0 +1,92 @@
+{
+  "built_at_utc": "2026-12-04T14:43:49.521352+00:00",
+  "source_date_epoch": 1789698575,
+  "license_mode": "GPL-2.0-or-later",
+  "manifest_sha256": "fd977261738fc4861beab9bafa9c5a7da18b0423c62ed460d3d13aa894de5591",
+  "toolchain": {
+    "windows": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "VCToolsVersion": "14.44.35207",
+    "WindowsSDKVersion": "10.0.26100.0",
+    "VSCMD_VER": "17.14.7",
+    "cmake": "cmake version 3.31.6-msvc6",
+    "ninja": "1.12.1"
+  },
+  "sources": {
+    "ffmpeg": {
+      "archive": "ffmpeg-9.0.2.tar.xz",
+      "sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e"
+    },
+    "x264": {
+      "archive": "x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55.tar.gz",
+      "sha256": "65187fb65312f1108771d96d82451c75c88f8687275aeb4b38e320919c386fbc"
+    },
+    "x265": {
+      "archive": "x265_4.3.tar.gz",
+      "sha256": "83c53e4c8bbb8f1e33ed59e10a7d621d1d7801ca853910c3eb41f038b8ffb121"
+    },
+    "svt-av1": {
+      "archive": "SVT-AV1-v4.3.0.tar.bz2",
+      "sha256": "9223ce06e6172ad41357ed23b3b00f036e03794b86b0e20ea9ccb3f648b8955d"
+    }
+  },
+  "binary_sha256": {
+    "ffmpeg.exe": "4b7c04343c819afd53ec9505ab0c2b803df3eb3ad150abe5b3521bcf88582f16",
+    "ffprobe.exe": "9eabcac9950e766419d24b17a0f7218d02715d677e33fa15a0440d5e16295067"
+  },
+  "binary_imports": {
+    "ffmpeg.exe": [
+      "ADVAPI32.dll",
+      "bcrypt.dll",
+      "PSAPI.DLL",
+      "SHELL32.dll",
+      "KERNEL32.dll"
+    ],
+    "ffprobe.exe": [
+      "ADVAPI32.dll",
+      "bcrypt.dll",
+      "SHELL32.dll",
+      "KERNEL32.dll"
+    ]
+  },
+  "executable": "third_party/ffmpeg-gpl/build/windows-x64/bin/ffmpeg.exe",
+  "ffmpeg_version": "9.0.2",
+  "pinned": true,
+  "configuration_flags": [
+    "--prefix=/usr/local",
+    "--toolchain=msvc",
+    "--arch=x86_64",
+    "--target-os=win64",
+    "--disable-everything",
+    "--disable-autodetect",
+    "--disable-network",
+    "--disable-doc",
+    "--disable-debug",
+    "--disable-ffplay",
+    "--disable-shared",
+    "--enable-static",
+    "--enable-ffmpeg",
+    "--enable-ffprobe",
+    "--enable-avfilter",
+    "--enable-swscale",
+    "--enable-swresample",
+    "--enable-gpl",
+    "--enable-libx264",
+    "--enable-libx265",
+    "--enable-libsvtav1",
+    "--pkg-config-flags=--static",
+    "--enable-encoder=aac,ffv1,flac,libsvtav1,libx264,libx265,pcm_s24le,prores_ks,rawvideo",
+    "--enable-decoder=aac,ac3,alac,eac3,ffv1,flac,h264,hevc,mp3,opus,pcm_f32le,pcm_s16be,pcm_s16le,pcm_s24be,pcm_s24le,pcm_s32be,pcm_s32le,pcm_u8,prores,rawvideo,vorbis",
+    "--enable-parser=aac,ac3,ffv1,flac,h264,hevc,mpegaudio,opus,vorbis",
+    "--enable-demuxer=avi,flac,matroska,mov,mp3,ogg,rawvideo,wav",
+    "--enable-muxer=matroska,mov,mp4,null,rawvideo,wav",
+    "--enable-protocol=file,pipe",
+    "--enable-filter=aformat,anull,apad,aresample,asetpts,atempo,atrim,buffer,buffersink,format,null,scale"
+  ],
+  "extended_encoders": [
+    "libsvtav1",
+    "libx264",
+    "libx265"
+  ],
+  "audit": "passed"
+}
