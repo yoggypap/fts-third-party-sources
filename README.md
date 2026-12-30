@@ -3,7 +3,7 @@
 This repository publishes the third-party sources, build configurations, build and install scripts, license texts
 and notices for Frame Timing Studio. It does not contain Frame Timing Studio itself or its source code.
 
-**Covered: the releases listed below.** macOS 1.0.0 (builds 6, 8, 9), 1.0.1 (build 18) and 1.0.2 (build 20); Windows 1.0.0 (build 16),
+**Covered: the releases listed below.** macOS 1.0.0 (builds 6, 8, 9), 1.0.1 (build 18), 1.0.2 (build 20) and 1.0.3 (build 23); Windows 1.0.0 (build 16),
 1.0.1 (build 17) and 1.0.2 (build 19). The folders of the Windows build 10 candidate and of the local control builds 4
 to 8 describe builds which are **not** official releases. If you received a copy for a release or configuration that is
 not listed, use the source materials or instructions supplied with it, or ask at the contact address.
@@ -29,6 +29,7 @@ independent of application purchase, activation and acceptance of the Frame Timi
 | [1.0.1 (Build 17)](releases/windows-x64/frame-timing-studio-1.0.1-build17/) | Windows x64 | Same third-party materials as build 19 |
 | [1.0.0 (Build 16)](releases/windows-x64/frame-timing-studio-1.0.0-build16/) | Windows x64 | Same third-party materials as build 17 |
 | [1.0.2 (Build 20)](releases/macos-arm64/frame-timing-studio-1.0.2-build20/) | macOS arm64 | Same FFmpeg, PyAV and Qt binaries as build 9 |
+| [1.0.3 (Build 23)](releases/macos-arm64/frame-timing-studio-1.0.3-build23/) | macOS arm64 | Same FFmpeg, PyAV and Qt binaries as build 9 |
 | [1.0.1 (Build 18)](releases/macos-arm64/frame-timing-studio-1.0.1-build18/) | macOS arm64 | Same FFmpeg, PyAV and Qt binaries as build 9 |
 | 1.0.0 (Build 10, internal candidate; see its folder) | Windows x64 | FFmpeg 9.0.2 LGPL programs and shared libraries with libvpl, nv-codec-headers, AMF headers and zlib; PyAV 18.1.0; Qt 6.11.0, PySide6 6.11.0 and Shiboken6 6.11.0 |
 | Local control builds 4 to 8 (not an official release; see its folder) | Windows x64 | FFmpeg 9.0.2 GPL programs with x264 (b35605a), x265 4.3 and SVT-AV1 4.3.0 |

@@ -1,0 +1,979 @@
+{
+  "status": "passed",
+  "pyav_version": "18.1.0",
+  "ffmpeg_version": "9.0.2",
+  "ffmpeg_configuration": "--prefix=/usr/local --cc=clang --arch=arm64 --target-os=darwin --install-name-dir='@rpath' --disable-everything --disable-autodetect --disable-network --disable-doc --disable-debug --disable-ffmpeg --disable-ffprobe --disable-ffplay --disable-static --enable-shared --enable-pic --enable-avcodec --enable-avdevice --enable-avfilter --enable-avformat --enable-avutil --enable-swresample --enable-swscale --enable-videotoolbox --enable-zlib --enable-decoder='ffv1,h264,hevc,lagarith,mjpeg,prores,rawvideo,utvideo' --enable-encoder='ffv1,h264_videotoolbox,hevc_videotoolbox,prores_ks,rawvideo' --enable-parser='ffv1,h264,hevc,mjpeg,prores' --enable-demuxer='avi,matroska,mov' --enable-muxer='avi,matroska,mov,mp4' --enable-protocol=file --enable-filter='buffer,buffersink,format,null,scale' --extra-cflags='-mmacosx-version-min=15.0 -fPIC' --extra-ldflags='-mmacosx-version-min=15.0 -Wl,-no_adhoc_codesign'",
+  "license_mode": "LGPL-2.1-or-later FFmpeg shared libraries; separate from FFmpeg CLI",
+  "architecture": "arm64",
+  "library_versions": {
+    "libavutil": [
+      61,
+      1,
+      102
+    ],
+    "libavcodec": [
+      63,
+      1,
+      102
+    ],
+    "libavformat": [
+      63,
+      1,
+      102
+    ],
+    "libavdevice": [
+      63,
+      1,
+      102
+    ],
+    "libavfilter": [
+      12,
+      1,
+      102
+    ],
+    "libswscale": [
+      10,
+      1,
+      102
+    ],
+    "libswresample": [
+      7,
+      1,
+      102
+    ]
+  },
+  "extension_module_count": 49,
+  "shared_library_count": 7,
+  "required_format_capabilities": {
+    "avi": {
+      "input": true,
+      "output": true
+    },
+    "matroska": {
+      "input": true,
+      "output": true
+    },
+    "mov": {
+      "input": true,
+      "output": true
+    },
+    "mp4": {
+      "input": true,
+      "output": true
+    }
+  },
+  "libx264_libx265_file_presence": [],
+  "libx264_libx265_linked_dependencies": [],
+  "forbidden_configuration_flags": [],
+  "forbidden_codec_registry_entries": [],
+  "external_dependencies": [],
+  "unresolved_rpaths": [],
+  "native_binaries": [
+    {
+      "path": "av/_core.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/audio/codeccontext.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/audio/fifo.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/audio/format.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/audio/frame.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/audio/layout.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/audio/plane.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/audio/resampler.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/audio/stream.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/bitstream.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/buffer.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/codec/codec.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/codec/context.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/codec/hwaccel.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/container/core.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/container/input.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/container/output.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/container/pyio.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/container/streams.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/device.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/dictionary.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/error.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/filter/context.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/filter/filter.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/filter/graph.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/filter/link.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/filter/loudnorm.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/format.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/frame.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/index.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/logging.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/opaque.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/packet.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/plane.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/rational.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/sidedata/encparams.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/sidedata/motionvectors.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/sidedata/sidedata.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/stream.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/subtitles/codeccontext.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/subtitles/stream.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/subtitles/subtitle.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/utils.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/video/codeccontext.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/video/format.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/video/frame.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/video/plane.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/video/reformatter.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/video/stream.abi3.so",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libswresample.7.dylib",
+        "/usr/lib/libSystem.B.dylib"
+      ]
+    },
+    {
+      "path": "av/__dot__dylibs/libavcodec.63.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "av/__dot__dylibs/libavdevice.63.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "av/__dot__dylibs/libavfilter.12.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "av/__dot__dylibs/libavformat.63.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "av/__dot__dylibs/libavutil.61.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "av/__dot__dylibs/libswresample.7.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libswresample.7.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "av/__dot__dylibs/libswscale.10.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    }
+  ]
+}

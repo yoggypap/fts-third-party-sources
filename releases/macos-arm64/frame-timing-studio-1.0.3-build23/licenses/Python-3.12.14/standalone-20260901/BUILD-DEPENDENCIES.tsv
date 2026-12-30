@@ -1,0 +1,8 @@
+dependency	version	SPDX or upstream status	source URL	source SHA-256
+bzip2	1.0.8	bzip2-1.0.6	https://astral-sh.github.io/mirror/files/bzip2-1.0.8.tar.gz	ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269
+expat	2.8.4	MIT	https://github.com/libexpat/libexpat/releases/download/R_2_8_4/expat-2.8.4.tar.xz	656ae1cc8da3b4ea513bb4e254f33e6243938084c0ec6239da873376b09985a7
+libffi	3.4.8	MIT	https://github.com/libffi/libffi/releases/download/v3.4.8/libffi-3.4.8.tar.gz	bc9842a18898bfacb0ed1252c4febcc7e78fa139fd27fdc7a3e30d9d9356119b
+mpdecimal	4.0.0	BSD-2-Clause	https://astral-sh.github.io/mirror/files/mpdecimal-4.0.0.tar.gz	942445c3245b22730fd41a67a7c5c231d11cb1b9936b9c0f76334fb7d0b4468c
+openssl-3.5	3.5.8	Apache-2.0	https://github.com/openssl/openssl/releases/download/openssl-3.5.8/openssl-3.5.8.tar.gz	a8f84a39918ec6415ce765d9b429d313ba97b8143169c172e734b9514464f5b2
+sqlite	3.53.1.0	Public domain per SQLite copyright notice	https://www.sqlite.org/2026/sqlite-autoconf-3530100.tar.gz	83e6b2020a034e9a7ad4a72feea59e1ad52f162e09cbd26735a3ffb98359fc4f
+xz	5.8.3	0BSD	https://github.com/tukaani-project/xz/releases/download/v5.8.3/xz-5.8.3.tar.gz	3d3a1b973af218114f4f889bbaa2f4c037deaae0c8e815eec381c3d546b974a0

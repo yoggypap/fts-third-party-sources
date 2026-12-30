@@ -1,0 +1,138 @@
+{
+  "built_at_utc": "2026-10-25T18:25:05.141189+00:00",
+  "profile": "pyav-lgpl-shared",
+  "ffmpeg_version": "9.0.2",
+  "source_sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e",
+  "profile_sha256": "15293c923f1e7405f0c186a1bce919d045b93a59b7da1d82b24fee359ec427c6",
+  "architecture": "arm64",
+  "minimum_macos_version": "15.0",
+  "license_mode": "LGPL-2.1-or-later",
+  "configuration": "--prefix=/usr/local --cc=clang --arch=arm64 --target-os=darwin --install-name-dir='@rpath' --disable-everything --disable-autodetect --disable-network --disable-doc --disable-debug --disable-ffmpeg --disable-ffprobe --disable-ffplay --disable-static --enable-shared --enable-pic --enable-avcodec --enable-avdevice --enable-avfilter --enable-avformat --enable-avutil --enable-swresample --enable-swscale --enable-videotoolbox --enable-zlib --enable-decoder='ffv1,h264,hevc,lagarith,mjpeg,prores,rawvideo,utvideo' --enable-encoder='ffv1,h264_videotoolbox,hevc_videotoolbox,prores_ks,rawvideo' --enable-parser='ffv1,h264,hevc,mjpeg,prores' --enable-demuxer='avi,matroska,mov' --enable-muxer='avi,matroska,mov,mp4' --enable-protocol=file --enable-filter='buffer,buffersink,format,null,scale' --extra-cflags='-mmacosx-version-min=15.0 -fPIC' --extra-ldflags='-mmacosx-version-min=15.0 -Wl,-no_adhoc_codesign'",
+  "active_forbidden_features": [],
+  "shared_libraries": [
+    {
+      "path": "libavcodec.63.1.102.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "libavdevice.63.1.102.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavdevice.63.dylib",
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "libavfilter.12.1.102.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavfilter.12.dylib",
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "libavformat.63.1.102.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavformat.63.dylib",
+        "@rpath/libavcodec.63.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "libavutil.61.1.102.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "libswresample.7.1.102.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libswresample.7.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    },
+    {
+      "path": "libswscale.10.1.102.dylib",
+      "architecture": [
+        "arm64"
+      ],
+      "dependencies": [
+        "@rpath/libswscale.10.dylib",
+        "@rpath/libavutil.61.dylib",
+        "/usr/lib/libSystem.B.dylib",
+        "/usr/lib/libz.1.dylib",
+        "/System/Library/Frameworks/VideoToolbox.framework/Versions/A/VideoToolbox",
+        "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+        "/System/Library/Frameworks/CoreMedia.framework/Versions/A/CoreMedia",
+        "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+        "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+      ]
+    }
+  ],
+  "prefix": "<repo>/third_party/ffmpeg/build/macos-arm64-pyav/prefix/usr/local",
+  "audit": "passed"
+}

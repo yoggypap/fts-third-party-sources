@@ -1,0 +1,101 @@
+{
+ "product": "Frame Timing Studio",
+ "version": "1.0.3",
+ "build": 23,
+ "os": "macOS",
+ "architecture": "arm64",
+ "status": "Released.",
+ "shipped_sha256": {
+  "Contents/Resources/ffmpeg/bin/ffmpeg": {
+   "developer_id_signed": "84c14a363c071efd8df0fc7a590587e25a1b4708cadd1c65e5e52b5dd0dd6a3b",
+   "before_signing": "03afa0fd3f171b614e6ecc91106080b76b50838de64541f0fd9ef9516724e0c4"
+  },
+  "Contents/Resources/ffmpeg/bin/ffprobe": {
+   "developer_id_signed": "66f581576918553e9fdd0ab91727f776be503be0eb7262060364c801082f1493",
+   "before_signing": "d2c3a5284728c7698fa0e7e1c0b679370827c9d39d6236b274272be17cb66784"
+  },
+  "Contents/Resources/ffmpeg-gpl/bin/ffmpeg": {
+   "developer_id_signed": "0708f03d4fb210a1a4e8706b44c45e67e90faf2861f7f347fdcad06fc7527fcb",
+   "before_signing": "1f5d4666ca716de5f3bc523a113ee6c51ae6e698458fde07dae2b8243df62112"
+  },
+  "Contents/Resources/ffmpeg-gpl/bin/ffprobe": {
+   "developer_id_signed": "7a4c8a01f69c7131a795fffda308905f76bb1275177faf6e9d59c5546696000e",
+   "before_signing": "bd6192ffe8af515c56dcbf527191546d40c45cba74b75da075e6871c233321e6"
+  },
+  "Contents/Frameworks/av/__dot__dylibs/libavcodec.63.dylib": {
+   "developer_id_signed": "c025650eae3a3de5d7add232e55533f527e3f11fe221982e23ca67729784435a",
+   "before_signing": "d9baca8a26dc180e6f13ea9b3b35ba22437d6b6aa6063c13cf0cad00de242c37"
+  },
+  "Contents/Frameworks/av/__dot__dylibs/libavdevice.63.dylib": {
+   "developer_id_signed": "bcee6104b70f74922eb39df9320a0148f0f2f683e5dac669bc502aa59a8d3efc",
+   "before_signing": "a0112dac17ae15f2bb22686025dca5bcc3e961d5e66eddc68c9682eab02d836e"
+  },
+  "Contents/Frameworks/av/__dot__dylibs/libavfilter.12.dylib": {
+   "developer_id_signed": "c36568e2fe13e0c9b4a4f94048f1bab25121190d61a7787186d38ec794f95906",
+   "before_signing": "73124bd3905029e65199ebf272f20ee7db831e37cb0021f35c5791d838e88d72"
+  },
+  "Contents/Frameworks/av/__dot__dylibs/libavformat.63.dylib": {
+   "developer_id_signed": "2cad0f14d4da7dc04bd456d3fb626c44c3d0781f1d69bac628a27f78253f8241",
+   "before_signing": "cf6d0cbcb41bbe9c961ca7e3e550fbafba36e04018e251b021512923f310b8c5"
+  },
+  "Contents/Frameworks/av/__dot__dylibs/libavutil.61.dylib": {
+   "developer_id_signed": "c845283244f3baaaef5946adaa5876874eca9c3d1f4119310cf853fd40eff8ba",
+   "before_signing": "c605c16d82e33a84bea6e753611fed2ee2b689e86cbfd5b003b41d5e7641a324"
+  },
+  "Contents/Frameworks/av/__dot__dylibs/libswresample.7.dylib": {
+   "developer_id_signed": "2595f294a18c441a46f8f1b0c02e1d61d8b278517f2ae80f0a9a53b6b1f81b72",
+   "before_signing": "224818d24efd446742fd7369079f7343df4d968cd5afa5df2c762b057ec53206"
+  },
+  "Contents/Frameworks/av/__dot__dylibs/libswscale.10.dylib": {
+   "developer_id_signed": "179af9f633da74ac62251c821cdb160add34fdf10aee0ba4025a1d6e27d0fa5c",
+   "before_signing": "655dd49e90e562938dad724aecc2c593729342587fe7735e76e9442267d7c4fc"
+  }
+ },
+ "note": "The third-party programs and libraries are the ones of build 9: before Developer ID signing they are byte-identical (FFmpeg LGPL programs, FFmpeg GPL programs and the PyAV FFmpeg libraries were not rebuilt). Signing changes the hashes.",
+ "sources": [
+  {
+   "archive": "SVT-AV1-v4.3.0.tar.bz2",
+   "sha256": "9223ce06e6172ad41357ed23b3b00f036e03794b86b0e20ea9ccb3f648b8955d",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-extended-encoders-control/SVT-AV1-v4.3.0.tar.bz2"
+  },
+  {
+   "archive": "av-18.1.0.tar.gz",
+   "sha256": "47bfc286e1bc9de7ab4681fc2b575cd2460a66919d31ffe1bd5aa54fae531a28",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/av-18.1.0.tar.gz"
+  },
+  {
+   "archive": "ffmpeg-9.0.2.tar.xz",
+   "sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/ffmpeg-9.0.2.tar.xz"
+  },
+  {
+   "archive": "pyside-setup-everywhere-src-6.11.0.tar.xz",
+   "sha256": "48d5c44d7c3ed861055d5491486e6a220ef5006573cae01a5fae3fb69d786336",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/pyside-setup-everywhere-src-6.11.0.tar.xz"
+  },
+  {
+   "archive": "qtbase-everywhere-src-6.11.0.tar.xz",
+   "sha256": "231ad85979864d914dc9568a1b71c91d6cf20d7b2021d059103bf0eb51cb755e",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/qtbase-everywhere-src-6.11.0.tar.xz"
+  },
+  {
+   "archive": "qtimageformats-everywhere-src-6.11.0.tar.xz",
+   "sha256": "d3adb02ac5e2fe24068dbdaee0d7cc68cc3fa8553291c1bfce77c9fe8e940cc8",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-1.0.0-build10/qtimageformats-everywhere-src-6.11.0.tar.xz"
+  },
+  {
+   "archive": "x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55.tar.gz",
+   "sha256": "4f1c35d11c7b09ca1a88affb914e1fc3daee888732786a66e51af4f786962c44",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/macos-arm64-1.0.0/x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55.tar.gz"
+  },
+  {
+   "archive": "x265_4.3.tar.gz",
+   "sha256": "83c53e4c8bbb8f1e33ed59e10a7d621d1d7801ca853910c3eb41f038b8ffb121",
+   "download": "https://github.com/yoggypap/fts-third-party-sources/releases/download/windows-x64-extended-encoders-control/x265_4.3.tar.gz"
+  }
+ ],
+ "build_scripts": "build/ (MIT, build/LICENSE): tools/build_ffmpeg.py, tools/build_ffmpeg_gpl.py, tools/build_pyav_ffmpeg.py, tools/build_pyav_runtime.sh",
+ "build_records": "build-records/",
+ "license_texts": "licenses/",
+ "replacement_instructions": "REPLACING_LIBRARIES.txt"
+}
