@@ -73,3 +73,14 @@ configuration with the linked x264 (revision b35605ace3ddf7c1a5d67a2eb553f034aef
 code, the configuration, the scripts and the license texts listed in
 `releases/macos-arm64/frame-timing-studio-1.0.3-build23/`. Email **yoggypap@gmail.com** and mention Build 23 for macOS
 arm64 if known.
+
+---
+
+Frame Timing Studio 1.0.3 (Build 24), Windows x64 (GNU General Public License version 2, section 3(b)).
+
+This offer is the same offer, from the same person and with the same terms, for copies of the Windows extended-encoder
+programs `ffmpeg.exe` and `ffprobe.exe` of this build supplied under this written-offer route. It covers FFmpeg 9.0.2
+in the extended-encoder configuration with the linked x264 (revision b35605ace3ddf7c1a5d67a2eb553f034aef41d55),
+x265 4.3 and SVT-AV1 4.3.0 code, the configuration, the scripts and the license texts listed in
+`releases/windows-x64/frame-timing-studio-1.0.3-build24/`. Email **yoggypap@gmail.com** and mention Build 24 for
+Windows x64 if known.

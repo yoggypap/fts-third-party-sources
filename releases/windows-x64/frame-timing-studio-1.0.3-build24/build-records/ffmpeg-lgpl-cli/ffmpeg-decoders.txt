@@ -1,0 +1,41 @@
+ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers
+  built with Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37029 for x64
+  configuration: --prefix=/usr/local --toolchain=msvc --arch=x86_64 --target-os=win64 --disable-everything --disable-autodetect --disable-network --disable-doc --disable-debug --disable-ffplay --disable-shared --enable-static --enable-ffnvcodec --enable-nvenc --enable-amf --enable-libvpl --enable-d3d11va --enable-dxva2 --enable-ffmpeg --enable-ffprobe --enable-avfilter --enable-swscale --enable-swresample --enable-encoder='aac,ffv1,flac,h264_amf,h264_nvenc,h264_qsv,hevc_amf,hevc_nvenc,hevc_qsv,pcm_s24le,prores_ks,rawvideo' --enable-decoder='aac,ac3,alac,eac3,ffv1,flac,h264,hevc,mp3,opus,pcm_f32le,pcm_s16be,pcm_s16le,pcm_s24be,pcm_s24le,pcm_s32be,pcm_s32le,pcm_u8,prores,rawvideo,vorbis' --enable-parser='aac,ac3,ffv1,flac,h264,hevc,mpegaudio,opus,vorbis' --enable-demuxer='avi,flac,matroska,mov,mp3,ogg,rawvideo,wav' --enable-muxer='matroska,mov,mp4,null,rawvideo,wav' --enable-protocol='file,pipe' --enable-filter='aformat,anull,apad,aresample,asetpts,atempo,atrim,buffer,buffersink,format,null,scale' --pkg-config-flags=--static
+  libavutil      61.  1.102 / 61.  1.102
+  libavcodec     63.  1.102 / 63.  1.102
+  libavformat    63.  1.102 / 63.  1.102
+  libavdevice    63.  1.102 / 63.  1.102
+  libavfilter    12.  1.102 / 12.  1.102
+  libswscale     10.  1.102 / 10.  1.102
+  libswresample   7.  1.102 /  7.  1.102
+Decoders:
+ V..... = Video
+ A..... = Audio
+ S..... = Subtitle
+ .F.... = Frame-level multithreading
+ ..S... = Slice-level multithreading
+ ...X.. = Codec is experimental
+ ....B. = Supports draw_horiz_band
+ .....D = Supports direct rendering method 1
+ ------
+ VFS..D ffv1                 FFmpeg video codec #1
+ VFS..D h264                 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10
+ VFS..D hevc                 HEVC (High Efficiency Video Coding)
+ VFS..D prores               Apple ProRes (iCodec Pro)
+ V..... rawvideo             raw video
+ A....D aac                  AAC (Advanced Audio Coding)
+ A....D ac3                  ATSC A/52A (AC-3)
+ AF...D alac                 ALAC (Apple Lossless Audio Codec)
+ A....D eac3                 ATSC A/52B (AC-3, E-AC-3)
+ AF...D flac                 FLAC (Free Lossless Audio Codec)
+ A....D mp3                  MP3 (MPEG audio layer 3)
+ A....D opus                 Opus
+ A....D pcm_f32le            PCM 32-bit floating point little-endian
+ A....D pcm_s16be            PCM signed 16-bit big-endian
+ A....D pcm_s16le            PCM signed 16-bit little-endian
+ A....D pcm_s24be            PCM signed 24-bit big-endian
+ A....D pcm_s24le            PCM signed 24-bit little-endian
+ A....D pcm_s32be            PCM signed 32-bit big-endian
+ A....D pcm_s32le            PCM signed 32-bit little-endian
+ A....D pcm_u8               PCM unsigned 8-bit
+ A....D vorbis               Vorbis

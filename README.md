@@ -4,7 +4,7 @@ This repository publishes the third-party sources, build configurations, build a
 and notices for Frame Timing Studio. It does not contain Frame Timing Studio itself or its source code.
 
 **Covered: the releases listed below.** macOS 1.0.0 (builds 6, 8, 9), 1.0.1 (build 18), 1.0.2 (build 20) and 1.0.3 (build 23); Windows 1.0.0 (build 16),
-1.0.1 (build 17) and 1.0.2 (build 19). The folders of the Windows build 10 candidate and of the local control builds 4
+1.0.1 (build 17), 1.0.2 (build 19) and 1.0.3 (build 24). The folders of the Windows build 10 candidate and of the local control builds 4
 to 8 describe builds which are **not** official releases. If you received a copy for a release or configuration that is
 not listed, use the source materials or instructions supplied with it, or ask at the contact address.
 
@@ -25,6 +25,7 @@ independent of application purchase, activation and acceptance of the Frame Timi
 
 | Release | OS / architecture | Components |
 | --- | --- | --- |
+| [1.0.3 (Build 24)](releases/windows-x64/frame-timing-studio-1.0.3-build24/) | Windows x64 | Same third-party materials as build 19 |
 | [1.0.2 (Build 19)](releases/windows-x64/frame-timing-studio-1.0.2-build19/) | Windows x64 | FFmpeg 9.0.2 LGPL and GPL programs (x264, x265, SVT-AV1) and LGPL shared libraries with libvpl, nv-codec-headers, AMF headers and zlib; PyAV 18.1.0; Qt, PySide6 and Shiboken6 6.11.0; Mesa/LLVM `opengl32sw.dll` |
 | [1.0.1 (Build 17)](releases/windows-x64/frame-timing-studio-1.0.1-build17/) | Windows x64 | Same third-party materials as build 19 |
 | [1.0.0 (Build 16)](releases/windows-x64/frame-timing-studio-1.0.0-build16/) | Windows x64 | Same third-party materials as build 17 |
